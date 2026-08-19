@@ -78,7 +78,7 @@ GitHub Actions refreshes the rolling 7-day data Monday–Saturday, the rolling 3
 1. Under **Settings → Pages**, select **GitHub Actions** as the source.
 2. Push to `main`, or run **Deploy website** manually. Data workflow commits also trigger deployment.
 
-The project uses relative paths, so it works at `https://USERNAME.github.io/cybertracker/`.
+The project uses relative paths, so it works at `https://USERNAME.github.io/cyberpins/`.
 
 ## A note on the data
 

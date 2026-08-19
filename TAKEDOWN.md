@@ -4,7 +4,7 @@ CyberPins is a noncommercial link index. It does not independently verify linked
 
 ## Make a request
 
-For an ordinary correction, broken link, attribution issue, or removal request, [open a repository issue](https://github.com/ruchiradhar/cybertracker/issues/new). Include only what is necessary:
+For an ordinary correction, broken link, attribution issue, or removal request, [open a repository issue](https://github.com/ruchiradhar/cyberpins/issues/new). Include only what is necessary:
 
 - the CyberPins record, country, or source URL;
 - whether you want correction, removal, temporary suppression, or another remedy;
