@@ -1,0 +1,10 @@
+{
+  "updated_at": null,
+  "query_window_days": 30,
+  "dataset_window_days": 30,
+  "countries_expected": 245,
+  "countries_scanned": 0,
+  "countries_failed": 0,
+  "providers": ["gdelt-doc"],
+  "coverage": {}
+}

@@ -1,0 +1,40 @@
+.archive-controls {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 0 18px;
+  border-bottom: 1px solid var(--line);
+}
+
+.archive-controls > span {
+  color: var(--muted);
+  font: 500 9px 'DM Mono', monospace;
+  letter-spacing: .12em;
+  text-transform: uppercase;
+}
+
+.archive-range {
+  display: flex;
+  gap: 3px;
+}
+
+.archive-range button {
+  border: 1px solid transparent;
+  background: none;
+  padding: 7px 10px;
+  color: var(--muted);
+  font: 500 8px 'DM Mono', monospace;
+  text-transform: uppercase;
+  cursor: pointer;
+}
+
+.archive-range button:hover { color: var(--ink); }
+.archive-range button.active { color: var(--ink); border-color: #afb6af; background: #e8e7de; }
+
+.archive-controls + .country-header { padding-top: 20px; }
+
+@media (max-width: 560px) {
+  .archive-controls { display: block; }
+  .archive-range { margin-top: 10px; overflow-x: auto; }
+  .archive-range button { flex: 1 0 auto; }
+}

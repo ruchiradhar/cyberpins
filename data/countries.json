@@ -1,0 +1,4419 @@
+[
+  {
+    "code": "DZ",
+    "name": "Algeria",
+    "official_name": "People's Democratic Republic of Algeria",
+    "continent": "Africa",
+    "lat": 28,
+    "lon": 3,
+    "tlds": [
+      ".dz"
+    ],
+    "capitals": [
+      "Algiers"
+    ],
+    "aliases": [
+      "Dzayer",
+      "Algérie"
+    ]
+  },
+  {
+    "code": "AO",
+    "name": "Angola",
+    "official_name": "Republic of Angola",
+    "continent": "Africa",
+    "lat": -12.5,
+    "lon": 18.5,
+    "tlds": [
+      ".ao"
+    ],
+    "capitals": [
+      "Luanda"
+    ],
+    "aliases": [
+      "República de Angola",
+      "ʁɛpublika de an'ɡɔla"
+    ]
+  },
+  {
+    "code": "BJ",
+    "name": "Benin",
+    "official_name": "Republic of Benin",
+    "continent": "Africa",
+    "lat": 9.5,
+    "lon": 2.25,
+    "tlds": [
+      ".bj"
+    ],
+    "capitals": [
+      "Porto-Novo"
+    ],
+    "aliases": [
+      "Republic of Benin",
+      "République du Bénin"
+    ]
+  },
+  {
+    "code": "BW",
+    "name": "Botswana",
+    "official_name": "Republic of Botswana",
+    "continent": "Africa",
+    "lat": -22,
+    "lon": 24,
+    "tlds": [
+      ".bw"
+    ],
+    "capitals": [
+      "Gaborone"
+    ],
+    "aliases": [
+      "Republic of Botswana",
+      "Lefatshe la Botswana"
+    ]
+  },
+  {
+    "code": "IO",
+    "name": "British Indian Ocean Territory",
+    "official_name": "British Indian Ocean Territory",
+    "continent": "Africa",
+    "lat": -6,
+    "lon": 71.5,
+    "tlds": [
+      ".io"
+    ],
+    "capitals": [
+      "Diego Garcia"
+    ],
+    "aliases": []
+  },
+  {
+    "code": "BF",
+    "name": "Burkina Faso",
+    "official_name": "Burkina Faso",
+    "continent": "Africa",
+    "lat": 13,
+    "lon": -2,
+    "tlds": [
+      ".bf"
+    ],
+    "capitals": [
+      "Ouagadougou"
+    ],
+    "aliases": []
+  },
+  {
+    "code": "BI",
+    "name": "Burundi",
+    "official_name": "Republic of Burundi",
+    "continent": "Africa",
+    "lat": -3.5,
+    "lon": 30,
+    "tlds": [
+      ".bi"
+    ],
+    "capitals": [
+      "Gitega"
+    ],
+    "aliases": [
+      "Republic of Burundi",
+      "Republika y'Uburundi",
+      "République du Burundi"
+    ]
+  },
+  {
+    "code": "CM",
+    "name": "Cameroon",
+    "official_name": "Republic of Cameroon",
+    "continent": "Africa",
+    "lat": 6,
+    "lon": 12,
+    "tlds": [
+      ".cm"
+    ],
+    "capitals": [
+      "Yaoundé"
+    ],
+    "aliases": [
+      "Republic of Cameroon",
+      "République du Cameroun"
+    ]
+  },
+  {
+    "code": "CV",
+    "name": "Cape Verde",
+    "official_name": "Republic of Cabo Verde",
+    "continent": "Africa",
+    "lat": 16,
+    "lon": -24,
+    "tlds": [
+      ".cv"
+    ],
+    "capitals": [
+      "Praia"
+    ],
+    "aliases": [
+      "Republic of Cabo Verde",
+      "República de Cabo Verde"
+    ]
+  },
+  {
+    "code": "CF",
+    "name": "Central African Republic",
+    "official_name": "Central African Republic",
+    "continent": "Africa",
+    "lat": 7,
+    "lon": 21,
+    "tlds": [
+      ".cf"
+    ],
+    "capitals": [
+      "Bangui"
+    ],
+    "aliases": [
+      "Central African Republic",
+      "République centrafricaine"
+    ]
+  },
+  {
+    "code": "TD",
+    "name": "Chad",
+    "official_name": "Republic of Chad",
+    "continent": "Africa",
+    "lat": 15,
+    "lon": 19,
+    "tlds": [
+      ".td"
+    ],
+    "capitals": [
+      "N'Djamena"
+    ],
+    "aliases": [
+      "Tchad",
+      "Republic of Chad",
+      "République du Tchad"
+    ]
+  },
+  {
+    "code": "KM",
+    "name": "Comoros",
+    "official_name": "Union of the Comoros",
+    "continent": "Africa",
+    "lat": -12.16666666,
+    "lon": 44.25,
+    "tlds": [
+      ".km"
+    ],
+    "capitals": [
+      "Moroni"
+    ],
+    "aliases": [
+      "Union of the Comoros",
+      "Union des Comores",
+      "Udzima wa Komori",
+      "al-Ittiḥād al-Qumurī"
+    ]
+  },
+  {
+    "code": "CG",
+    "name": "Congo",
+    "official_name": "Republic of the Congo",
+    "continent": "Africa",
+    "lat": -1,
+    "lon": 15,
+    "tlds": [
+      ".cg"
+    ],
+    "capitals": [
+      "Brazzaville"
+    ],
+    "aliases": [
+      "Congo",
+      "Congo-Brazzaville"
+    ]
+  },
+  {
+    "code": "CD",
+    "name": "DR Congo",
+    "official_name": "Democratic Republic of the Congo",
+    "continent": "Africa",
+    "lat": 0,
+    "lon": 25,
+    "tlds": [
+      ".cd"
+    ],
+    "capitals": [
+      "Kinshasa"
+    ],
+    "aliases": [
+      "DR Congo",
+      "Congo-Kinshasa",
+      "Congo, the Democratic Republic of the",
+      "Democratic Republic of Congo"
+    ]
+  },
+  {
+    "code": "DJ",
+    "name": "Djibouti",
+    "official_name": "Republic of Djibouti",
+    "continent": "Africa",
+    "lat": 11.5,
+    "lon": 43,
+    "tlds": [
+      ".dj"
+    ],
+    "capitals": [
+      "Djibouti"
+    ],
+    "aliases": [
+      "Jabuuti",
+      "Gabuuti",
+      "Republic of Djibouti",
+      "République de Djibouti",
+      "Gabuutih Ummuuno",
+      "Jamhuuriyadda Jabuuti"
+    ]
+  },
+  {
+    "code": "EG",
+    "name": "Egypt",
+    "official_name": "Arab Republic of Egypt",
+    "continent": "Africa",
+    "lat": 27,
+    "lon": 30,
+    "tlds": [
+      ".eg"
+    ],
+    "capitals": [
+      "Cairo"
+    ],
+    "aliases": [
+      "Arab Republic of Egypt"
+    ]
+  },
+  {
+    "code": "GQ",
+    "name": "Equatorial Guinea",
+    "official_name": "Republic of Equatorial Guinea",
+    "continent": "Africa",
+    "lat": 2,
+    "lon": 10,
+    "tlds": [
+      ".gq"
+    ],
+    "capitals": [
+      "Malabo"
+    ],
+    "aliases": [
+      "Republic of Equatorial Guinea",
+      "República de Guinea Ecuatorial",
+      "République de Guinée équatoriale",
+      "República da Guiné Equatorial"
+    ]
+  },
+  {
+    "code": "ER",
+    "name": "Eritrea",
+    "official_name": "State of Eritrea",
+    "continent": "Africa",
+    "lat": 15,
+    "lon": 39,
+    "tlds": [
+      ".er"
+    ],
+    "capitals": [
+      "Asmara"
+    ],
+    "aliases": [
+      "State of Eritrea",
+      "ሃገረ ኤርትራ",
+      "Dawlat Iritriyá",
+      "ʾErtrā",
+      "Iritriyā"
+    ]
+  },
+  {
+    "code": "SZ",
+    "name": "Eswatini",
+    "official_name": "Kingdom of Eswatini",
+    "continent": "Africa",
+    "lat": -26.5,
+    "lon": 31.5,
+    "tlds": [
+      ".sz"
+    ],
+    "capitals": [
+      "Lobamba"
+    ],
+    "aliases": [
+      "Swaziland",
+      "weSwatini",
+      "Swatini",
+      "Ngwane",
+      "Kingdom of Eswatini",
+      "Umbuso weSwatini"
+    ]
+  },
+  {
+    "code": "ET",
+    "name": "Ethiopia",
+    "official_name": "Federal Democratic Republic of Ethiopia",
+    "continent": "Africa",
+    "lat": 8,
+    "lon": 38,
+    "tlds": [
+      ".et"
+    ],
+    "capitals": [
+      "Addis Ababa"
+    ],
+    "aliases": [
+      "ʾĪtyōṗṗyā",
+      "Federal Democratic Republic of Ethiopia",
+      "የኢትዮጵያ ፌዴራላዊ ዲሞክራሲያዊ ሪፐብሊክ"
+    ]
+  },
+  {
+    "code": "GA",
+    "name": "Gabon",
+    "official_name": "Gabonese Republic",
+    "continent": "Africa",
+    "lat": -1,
+    "lon": 11.75,
+    "tlds": [
+      ".ga"
+    ],
+    "capitals": [
+      "Libreville"
+    ],
+    "aliases": [
+      "Gabonese Republic",
+      "République Gabonaise"
+    ]
+  },
+  {
+    "code": "GM",
+    "name": "Gambia",
+    "official_name": "Republic of the Gambia",
+    "continent": "Africa",
+    "lat": 13.46666666,
+    "lon": -16.56666666,
+    "tlds": [
+      ".gm"
+    ],
+    "capitals": [
+      "Banjul"
+    ],
+    "aliases": [
+      "Republic of the Gambia"
+    ]
+  },
+  {
+    "code": "GH",
+    "name": "Ghana",
+    "official_name": "Republic of Ghana",
+    "continent": "Africa",
+    "lat": 8,
+    "lon": -2,
+    "tlds": [
+      ".gh"
+    ],
+    "capitals": [
+      "Accra"
+    ],
+    "aliases": []
+  },
+  {
+    "code": "GN",
+    "name": "Guinea",
+    "official_name": "Republic of Guinea",
+    "continent": "Africa",
+    "lat": 11,
+    "lon": -10,
+    "tlds": [
+      ".gn"
+    ],
+    "capitals": [
+      "Conakry"
+    ],
+    "aliases": [
+      "Republic of Guinea",
+      "République de Guinée"
+    ]
+  },
+  {
+    "code": "GW",
+    "name": "Guinea-Bissau",
+    "official_name": "Republic of Guinea-Bissau",
+    "continent": "Africa",
+    "lat": 12,
+    "lon": -15,
+    "tlds": [
+      ".gw"
+    ],
+    "capitals": [
+      "Bissau"
+    ],
+    "aliases": [
+      "Republic of Guinea-Bissau",
+      "República da Guiné-Bissau"
+    ]
+  },
+  {
+    "code": "CI",
+    "name": "Ivory Coast",
+    "official_name": "Republic of Côte d'Ivoire",
+    "continent": "Africa",
+    "lat": 8,
+    "lon": -5,
+    "tlds": [
+      ".ci"
+    ],
+    "capitals": [
+      "Yamoussoukro"
+    ],
+    "aliases": [
+      "Côte d'Ivoire",
+      "Cote d'Ivoire",
+      "Ivory Coast",
+      "Republic of Côte d'Ivoire",
+      "République de Côte d'Ivoire"
+    ]
+  },
+  {
+    "code": "KE",
+    "name": "Kenya",
+    "official_name": "Republic of Kenya",
+    "continent": "Africa",
+    "lat": 1,
+    "lon": 38,
+    "tlds": [
+      ".ke"
+    ],
+    "capitals": [
+      "Nairobi"
+    ],
+    "aliases": [
+      "Republic of Kenya",
+      "Jamhuri ya Kenya"
+    ]
+  },
+  {
+    "code": "LS",
+    "name": "Lesotho",
+    "official_name": "Kingdom of Lesotho",
+    "continent": "Africa",
+    "lat": -29.5,
+    "lon": 28.5,
+    "tlds": [
+      ".ls"
+    ],
+    "capitals": [
+      "Maseru"
+    ],
+    "aliases": [
+      "Kingdom of Lesotho",
+      "Muso oa Lesotho"
+    ]
+  },
+  {
+    "code": "LR",
+    "name": "Liberia",
+    "official_name": "Republic of Liberia",
+    "continent": "Africa",
+    "lat": 6.5,
+    "lon": -9.5,
+    "tlds": [
+      ".lr"
+    ],
+    "capitals": [
+      "Monrovia"
+    ],
+    "aliases": [
+      "Republic of Liberia"
+    ]
+  },
+  {
+    "code": "LY",
+    "name": "Libya",
+    "official_name": "State of Libya",
+    "continent": "Africa",
+    "lat": 25,
+    "lon": 17,
+    "tlds": [
+      ".ly"
+    ],
+    "capitals": [
+      "Tripoli"
+    ],
+    "aliases": [
+      "State of Libya",
+      "Dawlat Libya"
+    ]
+  },
+  {
+    "code": "MG",
+    "name": "Madagascar",
+    "official_name": "Republic of Madagascar",
+    "continent": "Africa",
+    "lat": -20,
+    "lon": 47,
+    "tlds": [
+      ".mg"
+    ],
+    "capitals": [
+      "Antananarivo"
+    ],
+    "aliases": [
+      "Republic of Madagascar",
+      "Repoblikan'i Madagasikara",
+      "République de Madagascar"
+    ]
+  },
+  {
+    "code": "MW",
+    "name": "Malawi",
+    "official_name": "Republic of Malawi",
+    "continent": "Africa",
+    "lat": -13.5,
+    "lon": 34,
+    "tlds": [
+      ".mw"
+    ],
+    "capitals": [
+      "Lilongwe"
+    ],
+    "aliases": [
+      "Republic of Malawi"
+    ]
+  },
+  {
+    "code": "ML",
+    "name": "Mali",
+    "official_name": "Republic of Mali",
+    "continent": "Africa",
+    "lat": 17,
+    "lon": -4,
+    "tlds": [
+      ".ml"
+    ],
+    "capitals": [
+      "Bamako"
+    ],
+    "aliases": [
+      "Republic of Mali",
+      "République du Mali"
+    ]
+  },
+  {
+    "code": "MR",
+    "name": "Mauritania",
+    "official_name": "Islamic Republic of Mauritania",
+    "continent": "Africa",
+    "lat": 20,
+    "lon": -12,
+    "tlds": [
+      ".mr"
+    ],
+    "capitals": [
+      "Nouakchott"
+    ],
+    "aliases": [
+      "Islamic Republic of Mauritania",
+      "al-Jumhūriyyah al-ʾIslāmiyyah al-Mūrītāniyyah"
+    ]
+  },
+  {
+    "code": "MU",
+    "name": "Mauritius",
+    "official_name": "Republic of Mauritius",
+    "continent": "Africa",
+    "lat": -20.28333333,
+    "lon": 57.55,
+    "tlds": [
+      ".mu"
+    ],
+    "capitals": [
+      "Port Louis"
+    ],
+    "aliases": [
+      "Republic of Mauritius",
+      "République de Maurice"
+    ]
+  },
+  {
+    "code": "YT",
+    "name": "Mayotte",
+    "official_name": "Department of Mayotte",
+    "continent": "Africa",
+    "lat": -12.83333333,
+    "lon": 45.16666666,
+    "tlds": [
+      ".yt"
+    ],
+    "capitals": [
+      "Mamoudzou"
+    ],
+    "aliases": [
+      "Department of Mayotte",
+      "Département de Mayotte"
+    ]
+  },
+  {
+    "code": "MA",
+    "name": "Morocco",
+    "official_name": "Kingdom of Morocco",
+    "continent": "Africa",
+    "lat": 32,
+    "lon": -5,
+    "tlds": [
+      ".ma"
+    ],
+    "capitals": [
+      "Rabat"
+    ],
+    "aliases": [
+      "Kingdom of Morocco",
+      "Al-Mamlakah al-Maġribiyah"
+    ]
+  },
+  {
+    "code": "MZ",
+    "name": "Mozambique",
+    "official_name": "Republic of Mozambique",
+    "continent": "Africa",
+    "lat": -18.25,
+    "lon": 35,
+    "tlds": [
+      ".mz"
+    ],
+    "capitals": [
+      "Maputo"
+    ],
+    "aliases": [
+      "Republic of Mozambique",
+      "República de Moçambique"
+    ]
+  },
+  {
+    "code": "NA",
+    "name": "Namibia",
+    "official_name": "Republic of Namibia",
+    "continent": "Africa",
+    "lat": -22,
+    "lon": 17,
+    "tlds": [
+      ".na"
+    ],
+    "capitals": [
+      "Windhoek"
+    ],
+    "aliases": [
+      "Namibië",
+      "Republic of Namibia"
+    ]
+  },
+  {
+    "code": "NE",
+    "name": "Niger",
+    "official_name": "Republic of Niger",
+    "continent": "Africa",
+    "lat": 16,
+    "lon": 8,
+    "tlds": [
+      ".ne"
+    ],
+    "capitals": [
+      "Niamey"
+    ],
+    "aliases": [
+      "Nijar"
+    ]
+  },
+  {
+    "code": "NG",
+    "name": "Nigeria",
+    "official_name": "Federal Republic of Nigeria",
+    "continent": "Africa",
+    "lat": 10,
+    "lon": 8,
+    "tlds": [
+      ".ng"
+    ],
+    "capitals": [
+      "Abuja"
+    ],
+    "aliases": [
+      "Nijeriya",
+      "Naíjíríà",
+      "Federal Republic of Nigeria"
+    ]
+  },
+  {
+    "code": "RW",
+    "name": "Rwanda",
+    "official_name": "Republic of Rwanda",
+    "continent": "Africa",
+    "lat": -2,
+    "lon": 30,
+    "tlds": [
+      ".rw"
+    ],
+    "capitals": [
+      "Kigali"
+    ],
+    "aliases": [
+      "Republic of Rwanda",
+      "Repubulika y'u Rwanda",
+      "République du Rwanda"
+    ]
+  },
+  {
+    "code": "RE",
+    "name": "Réunion",
+    "official_name": "Réunion Island",
+    "continent": "Africa",
+    "lat": -21.15,
+    "lon": 55.5,
+    "tlds": [
+      ".re"
+    ],
+    "capitals": [
+      "Saint-Denis"
+    ],
+    "aliases": [
+      "Reunion"
+    ]
+  },
+  {
+    "code": "SH",
+    "name": "Saint Helena, Ascension and Tristan da Cunha",
+    "official_name": "Saint Helena, Ascension and Tristan da Cunha",
+    "continent": "Africa",
+    "lat": -15.95,
+    "lon": -5.72,
+    "tlds": [
+      ".sh",
+      ".ac"
+    ],
+    "capitals": [
+      "Jamestown"
+    ],
+    "aliases": [
+      "Saint Helena",
+      "St. Helena, Ascension and Tristan da Cunha"
+    ]
+  },
+  {
+    "code": "SN",
+    "name": "Senegal",
+    "official_name": "Republic of Senegal",
+    "continent": "Africa",
+    "lat": 14,
+    "lon": -14,
+    "tlds": [
+      ".sn"
+    ],
+    "capitals": [
+      "Dakar"
+    ],
+    "aliases": [
+      "Republic of Senegal",
+      "République du Sénégal"
+    ]
+  },
+  {
+    "code": "SC",
+    "name": "Seychelles",
+    "official_name": "Republic of Seychelles",
+    "continent": "Africa",
+    "lat": -4.58333333,
+    "lon": 55.66666666,
+    "tlds": [
+      ".sc"
+    ],
+    "capitals": [
+      "Victoria"
+    ],
+    "aliases": [
+      "Republic of Seychelles",
+      "Repiblik Sesel",
+      "République des Seychelles"
+    ]
+  },
+  {
+    "code": "SL",
+    "name": "Sierra Leone",
+    "official_name": "Republic of Sierra Leone",
+    "continent": "Africa",
+    "lat": 8.5,
+    "lon": -11.5,
+    "tlds": [
+      ".sl"
+    ],
+    "capitals": [
+      "Freetown"
+    ],
+    "aliases": [
+      "Republic of Sierra Leone"
+    ]
+  },
+  {
+    "code": "SO",
+    "name": "Somalia",
+    "official_name": "Federal Republic of Somalia",
+    "continent": "Africa",
+    "lat": 10,
+    "lon": 49,
+    "tlds": [
+      ".so"
+    ],
+    "capitals": [
+      "Mogadishu"
+    ],
+    "aliases": [
+      "aṣ-Ṣūmāl",
+      "Federal Republic of Somalia",
+      "Jamhuuriyadda Federaalka Soomaaliya",
+      "Jumhūriyyat aṣ-Ṣūmāl al-Fiderāliyya"
+    ]
+  },
+  {
+    "code": "ZA",
+    "name": "South Africa",
+    "official_name": "Republic of South Africa",
+    "continent": "Africa",
+    "lat": -29,
+    "lon": 24,
+    "tlds": [
+      ".za"
+    ],
+    "capitals": [
+      "Pretoria",
+      "Bloemfontein",
+      "Cape Town"
+    ],
+    "aliases": [
+      "Suid-Afrika",
+      "Republic of South Africa"
+    ]
+  },
+  {
+    "code": "SS",
+    "name": "South Sudan",
+    "official_name": "Republic of South Sudan",
+    "continent": "Africa",
+    "lat": 7,
+    "lon": 30,
+    "tlds": [
+      ".ss"
+    ],
+    "capitals": [
+      "Juba"
+    ],
+    "aliases": []
+  },
+  {
+    "code": "SD",
+    "name": "Sudan",
+    "official_name": "Republic of the Sudan",
+    "continent": "Africa",
+    "lat": 15,
+    "lon": 30,
+    "tlds": [
+      ".sd"
+    ],
+    "capitals": [
+      "Khartoum"
+    ],
+    "aliases": [
+      "Republic of the Sudan",
+      "Jumhūrīyat as-Sūdān"
+    ]
+  },
+  {
+    "code": "ST",
+    "name": "São Tomé and Príncipe",
+    "official_name": "Democratic Republic of São Tomé and Príncipe",
+    "continent": "Africa",
+    "lat": 1,
+    "lon": 7,
+    "tlds": [
+      ".st"
+    ],
+    "capitals": [
+      "São Tomé"
+    ],
+    "aliases": [
+      "Democratic Republic of São Tomé and Príncipe",
+      "Sao Tome and Principe",
+      "República Democrática de São Tomé e Príncipe"
+    ]
+  },
+  {
+    "code": "TZ",
+    "name": "Tanzania",
+    "official_name": "United Republic of Tanzania",
+    "continent": "Africa",
+    "lat": -6,
+    "lon": 35,
+    "tlds": [
+      ".tz"
+    ],
+    "capitals": [
+      "Dodoma"
+    ],
+    "aliases": [
+      "Tanzania, United Republic of",
+      "United Republic of Tanzania",
+      "Jamhuri ya Muungano wa Tanzania"
+    ]
+  },
+  {
+    "code": "TG",
+    "name": "Togo",
+    "official_name": "Togolese Republic",
+    "continent": "Africa",
+    "lat": 8,
+    "lon": 1.16666666,
+    "tlds": [
+      ".tg"
+    ],
+    "capitals": [
+      "Lomé"
+    ],
+    "aliases": [
+      "Togolese",
+      "Togolese Republic",
+      "République Togolaise"
+    ]
+  },
+  {
+    "code": "TN",
+    "name": "Tunisia",
+    "official_name": "Tunisian Republic",
+    "continent": "Africa",
+    "lat": 34,
+    "lon": 9,
+    "tlds": [
+      ".tn"
+    ],
+    "capitals": [
+      "Tunis"
+    ],
+    "aliases": [
+      "Republic of Tunisia",
+      "al-Jumhūriyyah at-Tūnisiyyah"
+    ]
+  },
+  {
+    "code": "UG",
+    "name": "Uganda",
+    "official_name": "Republic of Uganda",
+    "continent": "Africa",
+    "lat": 1,
+    "lon": 32,
+    "tlds": [
+      ".ug"
+    ],
+    "capitals": [
+      "Kampala"
+    ],
+    "aliases": [
+      "Republic of Uganda",
+      "Jamhuri ya Uganda"
+    ]
+  },
+  {
+    "code": "EH",
+    "name": "Western Sahara",
+    "official_name": "Sahrawi Arab Democratic Republic",
+    "continent": "Africa",
+    "lat": 24.5,
+    "lon": -13,
+    "tlds": [
+      ".eh"
+    ],
+    "capitals": [
+      "El Aaiún"
+    ],
+    "aliases": [
+      "Taneẓroft Tutrimt"
+    ]
+  },
+  {
+    "code": "ZM",
+    "name": "Zambia",
+    "official_name": "Republic of Zambia",
+    "continent": "Africa",
+    "lat": -15,
+    "lon": 30,
+    "tlds": [
+      ".zm"
+    ],
+    "capitals": [
+      "Lusaka"
+    ],
+    "aliases": [
+      "Republic of Zambia"
+    ]
+  },
+  {
+    "code": "ZW",
+    "name": "Zimbabwe",
+    "official_name": "Republic of Zimbabwe",
+    "continent": "Africa",
+    "lat": -20,
+    "lon": 30,
+    "tlds": [
+      ".zw"
+    ],
+    "capitals": [
+      "Harare"
+    ],
+    "aliases": [
+      "Republic of Zimbabwe"
+    ]
+  },
+  {
+    "code": "AF",
+    "name": "Afghanistan",
+    "official_name": "Islamic Republic of Afghanistan",
+    "continent": "Asia",
+    "lat": 33,
+    "lon": 65,
+    "tlds": [
+      ".af"
+    ],
+    "capitals": [
+      "Kabul"
+    ],
+    "aliases": [
+      "Afġānistān"
+    ]
+  },
+  {
+    "code": "AM",
+    "name": "Armenia",
+    "official_name": "Republic of Armenia",
+    "continent": "Asia",
+    "lat": 40,
+    "lon": 45,
+    "tlds": [
+      ".am"
+    ],
+    "capitals": [
+      "Yerevan"
+    ],
+    "aliases": [
+      "Hayastan",
+      "Republic of Armenia",
+      "Հայաստանի Հանրապետություն"
+    ]
+  },
+  {
+    "code": "AZ",
+    "name": "Azerbaijan",
+    "official_name": "Republic of Azerbaijan",
+    "continent": "Asia",
+    "lat": 40.5,
+    "lon": 47.5,
+    "tlds": [
+      ".az"
+    ],
+    "capitals": [
+      "Baku"
+    ],
+    "aliases": [
+      "Republic of Azerbaijan",
+      "Azərbaycan Respublikası"
+    ]
+  },
+  {
+    "code": "BH",
+    "name": "Bahrain",
+    "official_name": "Kingdom of Bahrain",
+    "continent": "Asia",
+    "lat": 26,
+    "lon": 50.55,
+    "tlds": [
+      ".bh"
+    ],
+    "capitals": [
+      "Manama"
+    ],
+    "aliases": [
+      "Kingdom of Bahrain",
+      "Mamlakat al-Baḥrayn"
+    ]
+  },
+  {
+    "code": "BD",
+    "name": "Bangladesh",
+    "official_name": "People's Republic of Bangladesh",
+    "continent": "Asia",
+    "lat": 24,
+    "lon": 90,
+    "tlds": [
+      ".bd"
+    ],
+    "capitals": [
+      "Dhaka"
+    ],
+    "aliases": [
+      "People's Republic of Bangladesh",
+      "Gônôprôjatôntri Bangladesh"
+    ]
+  },
+  {
+    "code": "BT",
+    "name": "Bhutan",
+    "official_name": "Kingdom of Bhutan",
+    "continent": "Asia",
+    "lat": 27.5,
+    "lon": 90.5,
+    "tlds": [
+      ".bt"
+    ],
+    "capitals": [
+      "Thimphu"
+    ],
+    "aliases": [
+      "Kingdom of Bhutan"
+    ]
+  },
+  {
+    "code": "BN",
+    "name": "Brunei",
+    "official_name": "Nation of Brunei, Abode of Peace",
+    "continent": "Asia",
+    "lat": 4.5,
+    "lon": 114.66666666,
+    "tlds": [
+      ".bn"
+    ],
+    "capitals": [
+      "Bandar Seri Begawan"
+    ],
+    "aliases": [
+      "Brunei Darussalam",
+      "Nation of Brunei",
+      "the Abode of Peace"
+    ]
+  },
+  {
+    "code": "KH",
+    "name": "Cambodia",
+    "official_name": "Kingdom of Cambodia",
+    "continent": "Asia",
+    "lat": 13,
+    "lon": 105,
+    "tlds": [
+      ".kh"
+    ],
+    "capitals": [
+      "Phnom Penh"
+    ],
+    "aliases": [
+      "Kingdom of Cambodia"
+    ]
+  },
+  {
+    "code": "CN",
+    "name": "China",
+    "official_name": "People's Republic of China",
+    "continent": "Asia",
+    "lat": 35,
+    "lon": 105,
+    "tlds": [
+      ".cn"
+    ],
+    "capitals": [
+      "Beijing"
+    ],
+    "aliases": [
+      "Zhōngguó",
+      "Zhongguo",
+      "Zhonghua",
+      "People's Republic of China",
+      "中华人民共和国",
+      "Zhōnghuá Rénmín Gònghéguó"
+    ]
+  },
+  {
+    "code": "GE",
+    "name": "Georgia",
+    "official_name": "Georgia",
+    "continent": "Asia",
+    "lat": 42,
+    "lon": 43.5,
+    "tlds": [
+      ".ge"
+    ],
+    "capitals": [
+      "Tbilisi"
+    ],
+    "aliases": [
+      "Sakartvelo"
+    ]
+  },
+  {
+    "code": "HK",
+    "name": "Hong Kong",
+    "official_name": "Hong Kong Special Administrative Region of the People's Republic of China",
+    "continent": "Asia",
+    "lat": 22.267,
+    "lon": 114.188,
+    "tlds": [
+      ".hk"
+    ],
+    "capitals": [
+      "City of Victoria"
+    ],
+    "aliases": []
+  },
+  {
+    "code": "IN",
+    "name": "India",
+    "official_name": "Republic of India",
+    "continent": "Asia",
+    "lat": 20,
+    "lon": 77,
+    "tlds": [
+      ".in"
+    ],
+    "capitals": [
+      "New Delhi"
+    ],
+    "aliases": [
+      "Bhārat",
+      "Republic of India",
+      "Bharat Ganrajya",
+      "இந்தியா"
+    ]
+  },
+  {
+    "code": "ID",
+    "name": "Indonesia",
+    "official_name": "Republic of Indonesia",
+    "continent": "Asia",
+    "lat": -5,
+    "lon": 120,
+    "tlds": [
+      ".id"
+    ],
+    "capitals": [
+      "Jakarta"
+    ],
+    "aliases": [
+      "Republic of Indonesia",
+      "Republik Indonesia"
+    ]
+  },
+  {
+    "code": "IR",
+    "name": "Iran",
+    "official_name": "Islamic Republic of Iran",
+    "continent": "Asia",
+    "lat": 32,
+    "lon": 53,
+    "tlds": [
+      ".ir"
+    ],
+    "capitals": [
+      "Tehran"
+    ],
+    "aliases": [
+      "Islamic Republic of Iran",
+      "Iran, Islamic Republic of",
+      "Jomhuri-ye Eslāmi-ye Irān"
+    ]
+  },
+  {
+    "code": "IQ",
+    "name": "Iraq",
+    "official_name": "Republic of Iraq",
+    "continent": "Asia",
+    "lat": 33,
+    "lon": 44,
+    "tlds": [
+      ".iq"
+    ],
+    "capitals": [
+      "Baghdad"
+    ],
+    "aliases": [
+      "Republic of Iraq",
+      "Jumhūriyyat al-‘Irāq"
+    ]
+  },
+  {
+    "code": "IL",
+    "name": "Israel",
+    "official_name": "State of Israel",
+    "continent": "Asia",
+    "lat": 31.47,
+    "lon": 35.13,
+    "tlds": [
+      ".il"
+    ],
+    "capitals": [
+      "Jerusalem"
+    ],
+    "aliases": [
+      "State of Israel",
+      "Medīnat Yisrā'el"
+    ]
+  },
+  {
+    "code": "JP",
+    "name": "Japan",
+    "official_name": "Japan",
+    "continent": "Asia",
+    "lat": 36,
+    "lon": 138,
+    "tlds": [
+      ".jp"
+    ],
+    "capitals": [
+      "Tokyo"
+    ],
+    "aliases": [
+      "Nippon",
+      "Nihon"
+    ]
+  },
+  {
+    "code": "JO",
+    "name": "Jordan",
+    "official_name": "Hashemite Kingdom of Jordan",
+    "continent": "Asia",
+    "lat": 31,
+    "lon": 36,
+    "tlds": [
+      ".jo"
+    ],
+    "capitals": [
+      "Amman"
+    ],
+    "aliases": [
+      "Hashemite Kingdom of Jordan",
+      "al-Mamlakah al-Urdunīyah al-Hāshimīyah"
+    ]
+  },
+  {
+    "code": "KZ",
+    "name": "Kazakhstan",
+    "official_name": "Republic of Kazakhstan",
+    "continent": "Asia",
+    "lat": 48,
+    "lon": 68,
+    "tlds": [
+      ".kz"
+    ],
+    "capitals": [
+      "Astana"
+    ],
+    "aliases": [
+      "Qazaqstan",
+      "Казахстан",
+      "Republic of Kazakhstan",
+      "Қазақстан Республикасы",
+      "Qazaqstan Respublïkası",
+      "Республика Казахстан",
+      "Respublika Kazakhstan"
+    ]
+  },
+  {
+    "code": "KW",
+    "name": "Kuwait",
+    "official_name": "State of Kuwait",
+    "continent": "Asia",
+    "lat": 29.5,
+    "lon": 45.75,
+    "tlds": [
+      ".kw"
+    ],
+    "capitals": [
+      "Kuwait City"
+    ],
+    "aliases": [
+      "State of Kuwait",
+      "Dawlat al-Kuwait"
+    ]
+  },
+  {
+    "code": "KG",
+    "name": "Kyrgyzstan",
+    "official_name": "Kyrgyz Republic",
+    "continent": "Asia",
+    "lat": 41,
+    "lon": 75,
+    "tlds": [
+      ".kg"
+    ],
+    "capitals": [
+      "Bishkek"
+    ],
+    "aliases": [
+      "Киргизия",
+      "Kyrgyz Republic",
+      "Кыргыз Республикасы",
+      "Kyrgyz Respublikasy"
+    ]
+  },
+  {
+    "code": "LA",
+    "name": "Laos",
+    "official_name": "Lao People's Democratic Republic",
+    "continent": "Asia",
+    "lat": 18,
+    "lon": 105,
+    "tlds": [
+      ".la"
+    ],
+    "capitals": [
+      "Vientiane"
+    ],
+    "aliases": [
+      "Lao People's Democratic Republic",
+      "Sathalanalat Paxathipatai Paxaxon Lao"
+    ]
+  },
+  {
+    "code": "LB",
+    "name": "Lebanon",
+    "official_name": "Lebanese Republic",
+    "continent": "Asia",
+    "lat": 33.83333333,
+    "lon": 35.83333333,
+    "tlds": [
+      ".lb"
+    ],
+    "capitals": [
+      "Beirut"
+    ],
+    "aliases": [
+      "Lebanese Republic",
+      "Al-Jumhūrīyah Al-Libnānīyah"
+    ]
+  },
+  {
+    "code": "MO",
+    "name": "Macau",
+    "official_name": "Macao Special Administrative Region of the People's Republic of China",
+    "continent": "Asia",
+    "lat": 22.16666666,
+    "lon": 113.55,
+    "tlds": [
+      ".mo"
+    ],
+    "capitals": [],
+    "aliases": [
+      "Macao",
+      "Macao Special Administrative Region of the People's Republic of China",
+      "中華人民共和國澳門特別行政區",
+      "Região Administrativa Especial de Macau da República Popular da China"
+    ]
+  },
+  {
+    "code": "MY",
+    "name": "Malaysia",
+    "official_name": "Malaysia",
+    "continent": "Asia",
+    "lat": 2.5,
+    "lon": 112.5,
+    "tlds": [
+      ".my"
+    ],
+    "capitals": [
+      "Kuala Lumpur"
+    ],
+    "aliases": []
+  },
+  {
+    "code": "MV",
+    "name": "Maldives",
+    "official_name": "Republic of the Maldives",
+    "continent": "Asia",
+    "lat": 3.25,
+    "lon": 73,
+    "tlds": [
+      ".mv"
+    ],
+    "capitals": [
+      "Malé"
+    ],
+    "aliases": [
+      "Maldive Islands",
+      "Republic of the Maldives",
+      "Dhivehi Raajjeyge Jumhooriyya"
+    ]
+  },
+  {
+    "code": "MN",
+    "name": "Mongolia",
+    "official_name": "Mongolia",
+    "continent": "Asia",
+    "lat": 46,
+    "lon": 105,
+    "tlds": [
+      ".mn"
+    ],
+    "capitals": [
+      "Ulan Bator"
+    ],
+    "aliases": []
+  },
+  {
+    "code": "MM",
+    "name": "Myanmar",
+    "official_name": "Republic of the Union of Myanmar",
+    "continent": "Asia",
+    "lat": 22,
+    "lon": 98,
+    "tlds": [
+      ".mm"
+    ],
+    "capitals": [
+      "Naypyidaw"
+    ],
+    "aliases": [
+      "Burma",
+      "Republic of the Union of Myanmar",
+      "Pyidaunzu Thanmăda Myăma Nainngandaw"
+    ]
+  },
+  {
+    "code": "NP",
+    "name": "Nepal",
+    "official_name": "Federal Democratic Republic of Nepal",
+    "continent": "Asia",
+    "lat": 28,
+    "lon": 84,
+    "tlds": [
+      ".np"
+    ],
+    "capitals": [
+      "Kathmandu"
+    ],
+    "aliases": [
+      "Federal Democratic Republic of Nepal",
+      "Loktāntrik Ganatantra Nepāl"
+    ]
+  },
+  {
+    "code": "KP",
+    "name": "North Korea",
+    "official_name": "Democratic People's Republic of Korea",
+    "continent": "Asia",
+    "lat": 40,
+    "lon": 127,
+    "tlds": [
+      ".kp"
+    ],
+    "capitals": [
+      "Pyongyang"
+    ],
+    "aliases": [
+      "Democratic People's Republic of Korea",
+      "조선민주주의인민공화국",
+      "Chosŏn Minjujuŭi Inmin Konghwaguk",
+      "Korea, Democratic People's Republic of"
+    ]
+  },
+  {
+    "code": "OM",
+    "name": "Oman",
+    "official_name": "Sultanate of Oman",
+    "continent": "Asia",
+    "lat": 21,
+    "lon": 57,
+    "tlds": [
+      ".om"
+    ],
+    "capitals": [
+      "Muscat"
+    ],
+    "aliases": [
+      "Sultanate of Oman",
+      "Salṭanat ʻUmān"
+    ]
+  },
+  {
+    "code": "PK",
+    "name": "Pakistan",
+    "official_name": "Islamic Republic of Pakistan",
+    "continent": "Asia",
+    "lat": 30,
+    "lon": 70,
+    "tlds": [
+      ".pk"
+    ],
+    "capitals": [
+      "Islamabad"
+    ],
+    "aliases": [
+      "Pākistān",
+      "Islamic Republic of Pakistan",
+      "Islāmī Jumhūriya'eh Pākistān"
+    ]
+  },
+  {
+    "code": "PS",
+    "name": "Palestine",
+    "official_name": "State of Palestine",
+    "continent": "Asia",
+    "lat": 31.9,
+    "lon": 35.2,
+    "tlds": [
+      ".ps"
+    ],
+    "capitals": [
+      "Ramallah"
+    ],
+    "aliases": [
+      "Palestine, State of",
+      "State of Palestine",
+      "Dawlat Filasṭin"
+    ]
+  },
+  {
+    "code": "PH",
+    "name": "Philippines",
+    "official_name": "Republic of the Philippines",
+    "continent": "Asia",
+    "lat": 13,
+    "lon": 122,
+    "tlds": [
+      ".ph"
+    ],
+    "capitals": [
+      "Manila"
+    ],
+    "aliases": [
+      "Republic of the Philippines",
+      "Repúblika ng Pilipinas"
+    ]
+  },
+  {
+    "code": "QA",
+    "name": "Qatar",
+    "official_name": "State of Qatar",
+    "continent": "Asia",
+    "lat": 25.5,
+    "lon": 51.25,
+    "tlds": [
+      ".qa"
+    ],
+    "capitals": [
+      "Doha"
+    ],
+    "aliases": [
+      "State of Qatar",
+      "Dawlat Qaṭar"
+    ]
+  },
+  {
+    "code": "SA",
+    "name": "Saudi Arabia",
+    "official_name": "Kingdom of Saudi Arabia",
+    "continent": "Asia",
+    "lat": 25,
+    "lon": 45,
+    "tlds": [
+      ".sa"
+    ],
+    "capitals": [
+      "Riyadh"
+    ],
+    "aliases": [
+      "Saudi",
+      "Kingdom of Saudi Arabia",
+      "Al-Mamlakah al-‘Arabiyyah as-Su‘ūdiyyah"
+    ]
+  },
+  {
+    "code": "SG",
+    "name": "Singapore",
+    "official_name": "Republic of Singapore",
+    "continent": "Asia",
+    "lat": 1.36666666,
+    "lon": 103.8,
+    "tlds": [
+      ".sg"
+    ],
+    "capitals": [
+      "Singapore"
+    ],
+    "aliases": [
+      "Singapura",
+      "Republik Singapura",
+      "新加坡共和国"
+    ]
+  },
+  {
+    "code": "KR",
+    "name": "South Korea",
+    "official_name": "Republic of Korea",
+    "continent": "Asia",
+    "lat": 37,
+    "lon": 127.5,
+    "tlds": [
+      ".kr"
+    ],
+    "capitals": [
+      "Seoul"
+    ],
+    "aliases": [
+      "Korea, Republic of",
+      "Republic of Korea"
+    ]
+  },
+  {
+    "code": "LK",
+    "name": "Sri Lanka",
+    "official_name": "Democratic Socialist Republic of Sri Lanka",
+    "continent": "Asia",
+    "lat": 7,
+    "lon": 81,
+    "tlds": [
+      ".lk"
+    ],
+    "capitals": [
+      "Colombo"
+    ],
+    "aliases": [
+      "ilaṅkai",
+      "Democratic Socialist Republic of Sri Lanka"
+    ]
+  },
+  {
+    "code": "SY",
+    "name": "Syria",
+    "official_name": "Syrian Arab Republic",
+    "continent": "Asia",
+    "lat": 35,
+    "lon": 38,
+    "tlds": [
+      ".sy"
+    ],
+    "capitals": [
+      "Damascus"
+    ],
+    "aliases": [
+      "Syrian Arab Republic",
+      "Al-Jumhūrīyah Al-ʻArabīyah As-Sūrīyah"
+    ]
+  },
+  {
+    "code": "TW",
+    "name": "Taiwan",
+    "official_name": "Republic of China (Taiwan)",
+    "continent": "Asia",
+    "lat": 23.5,
+    "lon": 121,
+    "tlds": [
+      ".tw"
+    ],
+    "capitals": [
+      "Taipei"
+    ],
+    "aliases": [
+      "Táiwān",
+      "Republic of China",
+      "Zhōnghuá Mínguó",
+      "Chinese Taipei"
+    ]
+  },
+  {
+    "code": "TJ",
+    "name": "Tajikistan",
+    "official_name": "Republic of Tajikistan",
+    "continent": "Asia",
+    "lat": 39,
+    "lon": 71,
+    "tlds": [
+      ".tj"
+    ],
+    "capitals": [
+      "Dushanbe"
+    ],
+    "aliases": [
+      "Toçikiston",
+      "Republic of Tajikistan",
+      "Ҷумҳурии Тоҷикистон",
+      "Çumhuriyi Toçikiston"
+    ]
+  },
+  {
+    "code": "TH",
+    "name": "Thailand",
+    "official_name": "Kingdom of Thailand",
+    "continent": "Asia",
+    "lat": 15,
+    "lon": 100,
+    "tlds": [
+      ".th"
+    ],
+    "capitals": [
+      "Bangkok"
+    ],
+    "aliases": [
+      "Prathet",
+      "Kingdom of Thailand",
+      "ราชอาณาจักรไทย",
+      "Ratcha Anachak Thai"
+    ]
+  },
+  {
+    "code": "TL",
+    "name": "Timor-Leste",
+    "official_name": "Democratic Republic of Timor-Leste",
+    "continent": "Asia",
+    "lat": -8.83333333,
+    "lon": 125.91666666,
+    "tlds": [
+      ".tl"
+    ],
+    "capitals": [
+      "Dili"
+    ],
+    "aliases": [
+      "East Timor",
+      "Timor",
+      "Democratic Republic of Timor-Leste",
+      "República Democrática de Timor-Leste",
+      "Repúblika Demokrátika Timór-Leste",
+      "Timór Lorosa'e",
+      "Timor Lorosae"
+    ]
+  },
+  {
+    "code": "TM",
+    "name": "Turkmenistan",
+    "official_name": "Turkmenistan",
+    "continent": "Asia",
+    "lat": 40,
+    "lon": 60,
+    "tlds": [
+      ".tm"
+    ],
+    "capitals": [
+      "Ashgabat"
+    ],
+    "aliases": []
+  },
+  {
+    "code": "TR",
+    "name": "Türkiye",
+    "official_name": "Republic of Türkiye",
+    "continent": "Asia",
+    "lat": 39,
+    "lon": 35,
+    "tlds": [
+      ".tr"
+    ],
+    "capitals": [
+      "Ankara"
+    ],
+    "aliases": [
+      "Turkiye",
+      "Republic of Turkey",
+      "Türkiye Cumhuriyeti"
+    ]
+  },
+  {
+    "code": "AE",
+    "name": "United Arab Emirates",
+    "official_name": "United Arab Emirates",
+    "continent": "Asia",
+    "lat": 24,
+    "lon": 54,
+    "tlds": [
+      ".ae"
+    ],
+    "capitals": [
+      "Abu Dhabi"
+    ],
+    "aliases": [
+      "Emirates"
+    ]
+  },
+  {
+    "code": "UZ",
+    "name": "Uzbekistan",
+    "official_name": "Republic of Uzbekistan",
+    "continent": "Asia",
+    "lat": 41,
+    "lon": 64,
+    "tlds": [
+      ".uz"
+    ],
+    "capitals": [
+      "Tashkent"
+    ],
+    "aliases": [
+      "Republic of Uzbekistan",
+      "O‘zbekiston Respublikasi",
+      "Ўзбекистон Республикаси"
+    ]
+  },
+  {
+    "code": "VN",
+    "name": "Vietnam",
+    "official_name": "Socialist Republic of Vietnam",
+    "continent": "Asia",
+    "lat": 16.16666666,
+    "lon": 107.83333333,
+    "tlds": [
+      ".vn"
+    ],
+    "capitals": [
+      "Hanoi"
+    ],
+    "aliases": [
+      "Socialist Republic of Vietnam",
+      "Cộng hòa Xã hội chủ nghĩa Việt Nam",
+      "Viet Nam"
+    ]
+  },
+  {
+    "code": "YE",
+    "name": "Yemen",
+    "official_name": "Republic of Yemen",
+    "continent": "Asia",
+    "lat": 15,
+    "lon": 48,
+    "tlds": [
+      ".ye"
+    ],
+    "capitals": [
+      "Sana'a"
+    ],
+    "aliases": [
+      "Yemeni Republic",
+      "al-Jumhūriyyah al-Yamaniyyah"
+    ]
+  },
+  {
+    "code": "AL",
+    "name": "Albania",
+    "official_name": "Republic of Albania",
+    "continent": "Europe",
+    "lat": 41,
+    "lon": 20,
+    "tlds": [
+      ".al"
+    ],
+    "capitals": [
+      "Tirana"
+    ],
+    "aliases": [
+      "Shqipëri",
+      "Shqipëria",
+      "Shqipnia"
+    ]
+  },
+  {
+    "code": "AD",
+    "name": "Andorra",
+    "official_name": "Principality of Andorra",
+    "continent": "Europe",
+    "lat": 42.5,
+    "lon": 1.5,
+    "tlds": [
+      ".ad"
+    ],
+    "capitals": [
+      "Andorra la Vella"
+    ],
+    "aliases": [
+      "Principality of Andorra",
+      "Principat d'Andorra"
+    ]
+  },
+  {
+    "code": "AT",
+    "name": "Austria",
+    "official_name": "Republic of Austria",
+    "continent": "Europe",
+    "lat": 47.33333333,
+    "lon": 13.33333333,
+    "tlds": [
+      ".at"
+    ],
+    "capitals": [
+      "Vienna"
+    ],
+    "aliases": [
+      "Osterreich",
+      "Oesterreich"
+    ]
+  },
+  {
+    "code": "BY",
+    "name": "Belarus",
+    "official_name": "Republic of Belarus",
+    "continent": "Europe",
+    "lat": 53,
+    "lon": 28,
+    "tlds": [
+      ".by"
+    ],
+    "capitals": [
+      "Minsk"
+    ],
+    "aliases": [
+      "Bielaruś",
+      "Republic of Belarus",
+      "Белоруссия",
+      "Республика Белоруссия"
+    ]
+  },
+  {
+    "code": "BE",
+    "name": "Belgium",
+    "official_name": "Kingdom of Belgium",
+    "continent": "Europe",
+    "lat": 50.83333333,
+    "lon": 4,
+    "tlds": [
+      ".be"
+    ],
+    "capitals": [
+      "Brussels"
+    ],
+    "aliases": [
+      "België",
+      "Belgie",
+      "Belgien",
+      "Belgique",
+      "Kingdom of Belgium",
+      "Koninkrijk België",
+      "Royaume de Belgique",
+      "Königreich Belgien"
+    ]
+  },
+  {
+    "code": "BA",
+    "name": "Bosnia and Herzegovina",
+    "official_name": "Bosnia and Herzegovina",
+    "continent": "Europe",
+    "lat": 44,
+    "lon": 18,
+    "tlds": [
+      ".ba"
+    ],
+    "capitals": [
+      "Sarajevo"
+    ],
+    "aliases": [
+      "Bosnia-Herzegovina",
+      "Босна и Херцеговина"
+    ]
+  },
+  {
+    "code": "BG",
+    "name": "Bulgaria",
+    "official_name": "Republic of Bulgaria",
+    "continent": "Europe",
+    "lat": 43,
+    "lon": 25,
+    "tlds": [
+      ".bg"
+    ],
+    "capitals": [
+      "Sofia"
+    ],
+    "aliases": [
+      "Republic of Bulgaria",
+      "Република България"
+    ]
+  },
+  {
+    "code": "HR",
+    "name": "Croatia",
+    "official_name": "Republic of Croatia",
+    "continent": "Europe",
+    "lat": 45.16666666,
+    "lon": 15.5,
+    "tlds": [
+      ".hr"
+    ],
+    "capitals": [
+      "Zagreb"
+    ],
+    "aliases": [
+      "Hrvatska",
+      "Republic of Croatia",
+      "Republika Hrvatska"
+    ]
+  },
+  {
+    "code": "CY",
+    "name": "Cyprus",
+    "official_name": "Republic of Cyprus",
+    "continent": "Europe",
+    "lat": 35,
+    "lon": 33,
+    "tlds": [
+      ".cy"
+    ],
+    "capitals": [
+      "Nicosia"
+    ],
+    "aliases": [
+      "Kýpros",
+      "Kıbrıs",
+      "Republic of Cyprus",
+      "Κυπριακή Δημοκρατία",
+      "Kıbrıs Cumhuriyeti"
+    ]
+  },
+  {
+    "code": "CZ",
+    "name": "Czechia",
+    "official_name": "Czech Republic",
+    "continent": "Europe",
+    "lat": 49.75,
+    "lon": 15.5,
+    "tlds": [
+      ".cz"
+    ],
+    "capitals": [
+      "Prague"
+    ],
+    "aliases": [
+      "Česká republika",
+      "Česko"
+    ]
+  },
+  {
+    "code": "DK",
+    "name": "Denmark",
+    "official_name": "Kingdom of Denmark",
+    "continent": "Europe",
+    "lat": 56,
+    "lon": 10,
+    "tlds": [
+      ".dk"
+    ],
+    "capitals": [
+      "Copenhagen"
+    ],
+    "aliases": [
+      "Danmark",
+      "Kingdom of Denmark",
+      "Kongeriget Danmark"
+    ]
+  },
+  {
+    "code": "EE",
+    "name": "Estonia",
+    "official_name": "Republic of Estonia",
+    "continent": "Europe",
+    "lat": 59,
+    "lon": 26,
+    "tlds": [
+      ".ee"
+    ],
+    "capitals": [
+      "Tallinn"
+    ],
+    "aliases": [
+      "Eesti",
+      "Republic of Estonia",
+      "Eesti Vabariik"
+    ]
+  },
+  {
+    "code": "FO",
+    "name": "Faroe Islands",
+    "official_name": "Faroe Islands",
+    "continent": "Europe",
+    "lat": 62,
+    "lon": -7,
+    "tlds": [
+      ".fo"
+    ],
+    "capitals": [
+      "Tórshavn"
+    ],
+    "aliases": [
+      "Føroyar",
+      "Færøerne",
+      "Faeroe Islands"
+    ]
+  },
+  {
+    "code": "FI",
+    "name": "Finland",
+    "official_name": "Republic of Finland",
+    "continent": "Europe",
+    "lat": 64,
+    "lon": 26,
+    "tlds": [
+      ".fi"
+    ],
+    "capitals": [
+      "Helsinki"
+    ],
+    "aliases": [
+      "Suomi",
+      "Republic of Finland",
+      "Suomen tasavalta",
+      "Republiken Finland"
+    ]
+  },
+  {
+    "code": "FR",
+    "name": "France",
+    "official_name": "French Republic",
+    "continent": "Europe",
+    "lat": 46,
+    "lon": 2,
+    "tlds": [
+      ".fr"
+    ],
+    "capitals": [
+      "Paris"
+    ],
+    "aliases": [
+      "French Republic",
+      "République française"
+    ]
+  },
+  {
+    "code": "DE",
+    "name": "Germany",
+    "official_name": "Federal Republic of Germany",
+    "continent": "Europe",
+    "lat": 51,
+    "lon": 9,
+    "tlds": [
+      ".de"
+    ],
+    "capitals": [
+      "Berlin"
+    ],
+    "aliases": [
+      "Federal Republic of Germany",
+      "Bundesrepublik Deutschland"
+    ]
+  },
+  {
+    "code": "GI",
+    "name": "Gibraltar",
+    "official_name": "Gibraltar",
+    "continent": "Europe",
+    "lat": 36.13333333,
+    "lon": -5.35,
+    "tlds": [
+      ".gi"
+    ],
+    "capitals": [
+      "Gibraltar"
+    ],
+    "aliases": []
+  },
+  {
+    "code": "GR",
+    "name": "Greece",
+    "official_name": "Hellenic Republic",
+    "continent": "Europe",
+    "lat": 39,
+    "lon": 22,
+    "tlds": [
+      ".gr"
+    ],
+    "capitals": [
+      "Athens"
+    ],
+    "aliases": [
+      "Elláda",
+      "Hellenic Republic",
+      "Ελληνική Δημοκρατία"
+    ]
+  },
+  {
+    "code": "GG",
+    "name": "Guernsey",
+    "official_name": "Bailiwick of Guernsey",
+    "continent": "Europe",
+    "lat": 49.46666666,
+    "lon": -2.58333333,
+    "tlds": [
+      ".gg"
+    ],
+    "capitals": [
+      "St. Peter Port"
+    ],
+    "aliases": [
+      "Bailiwick of Guernsey",
+      "Bailliage de Guernesey"
+    ]
+  },
+  {
+    "code": "HU",
+    "name": "Hungary",
+    "official_name": "Hungary",
+    "continent": "Europe",
+    "lat": 47,
+    "lon": 20,
+    "tlds": [
+      ".hu"
+    ],
+    "capitals": [
+      "Budapest"
+    ],
+    "aliases": []
+  },
+  {
+    "code": "IS",
+    "name": "Iceland",
+    "official_name": "Iceland",
+    "continent": "Europe",
+    "lat": 65,
+    "lon": -18,
+    "tlds": [
+      ".is"
+    ],
+    "capitals": [
+      "Reykjavik"
+    ],
+    "aliases": [
+      "Island",
+      "Republic of Iceland",
+      "Lýðveldið Ísland"
+    ]
+  },
+  {
+    "code": "IE",
+    "name": "Ireland",
+    "official_name": "Republic of Ireland",
+    "continent": "Europe",
+    "lat": 53,
+    "lon": -8,
+    "tlds": [
+      ".ie"
+    ],
+    "capitals": [
+      "Dublin"
+    ],
+    "aliases": [
+      "Republic of Ireland",
+      "Poblacht na hÉireann"
+    ]
+  },
+  {
+    "code": "IM",
+    "name": "Isle of Man",
+    "official_name": "Isle of Man",
+    "continent": "Europe",
+    "lat": 54.25,
+    "lon": -4.5,
+    "tlds": [
+      ".im"
+    ],
+    "capitals": [
+      "Douglas"
+    ],
+    "aliases": [
+      "Ellan Vannin",
+      "Mannin"
+    ]
+  },
+  {
+    "code": "IT",
+    "name": "Italy",
+    "official_name": "Italian Republic",
+    "continent": "Europe",
+    "lat": 42.83333333,
+    "lon": 12.83333333,
+    "tlds": [
+      ".it"
+    ],
+    "capitals": [
+      "Rome"
+    ],
+    "aliases": [
+      "Italian Republic",
+      "Repubblica italiana"
+    ]
+  },
+  {
+    "code": "JE",
+    "name": "Jersey",
+    "official_name": "Bailiwick of Jersey",
+    "continent": "Europe",
+    "lat": 49.25,
+    "lon": -2.16666666,
+    "tlds": [
+      ".je"
+    ],
+    "capitals": [
+      "Saint Helier"
+    ],
+    "aliases": [
+      "Bailiwick of Jersey",
+      "Bailliage de Jersey",
+      "Bailliage dé Jèrri"
+    ]
+  },
+  {
+    "code": "XK",
+    "name": "Kosovo",
+    "official_name": "Republic of Kosovo",
+    "continent": "Europe",
+    "lat": 42.666667,
+    "lon": 21.166667,
+    "tlds": [
+      ".xk"
+    ],
+    "capitals": [
+      "Pristina"
+    ],
+    "aliases": [
+      "Република Косово"
+    ]
+  },
+  {
+    "code": "LV",
+    "name": "Latvia",
+    "official_name": "Republic of Latvia",
+    "continent": "Europe",
+    "lat": 57,
+    "lon": 25,
+    "tlds": [
+      ".lv"
+    ],
+    "capitals": [
+      "Riga"
+    ],
+    "aliases": [
+      "Republic of Latvia",
+      "Latvijas Republika"
+    ]
+  },
+  {
+    "code": "LI",
+    "name": "Liechtenstein",
+    "official_name": "Principality of Liechtenstein",
+    "continent": "Europe",
+    "lat": 47.26666666,
+    "lon": 9.53333333,
+    "tlds": [
+      ".li"
+    ],
+    "capitals": [
+      "Vaduz"
+    ],
+    "aliases": [
+      "Principality of Liechtenstein",
+      "Fürstentum Liechtenstein"
+    ]
+  },
+  {
+    "code": "LT",
+    "name": "Lithuania",
+    "official_name": "Republic of Lithuania",
+    "continent": "Europe",
+    "lat": 56,
+    "lon": 24,
+    "tlds": [
+      ".lt"
+    ],
+    "capitals": [
+      "Vilnius"
+    ],
+    "aliases": [
+      "Republic of Lithuania",
+      "Lietuvos Respublika"
+    ]
+  },
+  {
+    "code": "LU",
+    "name": "Luxembourg",
+    "official_name": "Grand Duchy of Luxembourg",
+    "continent": "Europe",
+    "lat": 49.75,
+    "lon": 6.16666666,
+    "tlds": [
+      ".lu"
+    ],
+    "capitals": [
+      "Luxembourg"
+    ],
+    "aliases": [
+      "Grand Duchy of Luxembourg",
+      "Grand-Duché de Luxembourg",
+      "Großherzogtum Luxemburg",
+      "Groussherzogtum Lëtzebuerg"
+    ]
+  },
+  {
+    "code": "MT",
+    "name": "Malta",
+    "official_name": "Republic of Malta",
+    "continent": "Europe",
+    "lat": 35.83333333,
+    "lon": 14.58333333,
+    "tlds": [
+      ".mt"
+    ],
+    "capitals": [
+      "Valletta"
+    ],
+    "aliases": [
+      "Republic of Malta",
+      "Repubblika ta' Malta"
+    ]
+  },
+  {
+    "code": "MD",
+    "name": "Moldova",
+    "official_name": "Republic of Moldova",
+    "continent": "Europe",
+    "lat": 47,
+    "lon": 29,
+    "tlds": [
+      ".md"
+    ],
+    "capitals": [
+      "Chișinău"
+    ],
+    "aliases": [
+      "Moldova, Republic of",
+      "Republic of Moldova",
+      "Republica Moldova"
+    ]
+  },
+  {
+    "code": "MC",
+    "name": "Monaco",
+    "official_name": "Principality of Monaco",
+    "continent": "Europe",
+    "lat": 43.73333333,
+    "lon": 7.4,
+    "tlds": [
+      ".mc"
+    ],
+    "capitals": [
+      "Monaco"
+    ],
+    "aliases": [
+      "Principality of Monaco",
+      "Principauté de Monaco"
+    ]
+  },
+  {
+    "code": "ME",
+    "name": "Montenegro",
+    "official_name": "Montenegro",
+    "continent": "Europe",
+    "lat": 42.5,
+    "lon": 19.3,
+    "tlds": [
+      ".me"
+    ],
+    "capitals": [
+      "Podgorica"
+    ],
+    "aliases": [
+      "Crna Gora"
+    ]
+  },
+  {
+    "code": "NL",
+    "name": "Netherlands",
+    "official_name": "Kingdom of the Netherlands",
+    "continent": "Europe",
+    "lat": 52.5,
+    "lon": 5.75,
+    "tlds": [
+      ".nl"
+    ],
+    "capitals": [
+      "Amsterdam"
+    ],
+    "aliases": [
+      "Holland",
+      "Nederland",
+      "The Netherlands"
+    ]
+  },
+  {
+    "code": "MK",
+    "name": "North Macedonia",
+    "official_name": "Republic of North Macedonia",
+    "continent": "Europe",
+    "lat": 41.83333333,
+    "lon": 22,
+    "tlds": [
+      ".mk"
+    ],
+    "capitals": [
+      "Skopje"
+    ],
+    "aliases": [
+      "The former Yugoslav Republic of Macedonia",
+      "Republic of North Macedonia",
+      "Macedonia, The Former Yugoslav Republic of",
+      "Република Северна Македонија",
+      "Macedonia"
+    ]
+  },
+  {
+    "code": "NO",
+    "name": "Norway",
+    "official_name": "Kingdom of Norway",
+    "continent": "Europe",
+    "lat": 62,
+    "lon": 10,
+    "tlds": [
+      ".no"
+    ],
+    "capitals": [
+      "Oslo"
+    ],
+    "aliases": [
+      "Norge",
+      "Noreg",
+      "Kingdom of Norway",
+      "Kongeriket Norge",
+      "Kongeriket Noreg"
+    ]
+  },
+  {
+    "code": "PL",
+    "name": "Poland",
+    "official_name": "Republic of Poland",
+    "continent": "Europe",
+    "lat": 52,
+    "lon": 20,
+    "tlds": [
+      ".pl"
+    ],
+    "capitals": [
+      "Warsaw"
+    ],
+    "aliases": [
+      "Republic of Poland",
+      "Rzeczpospolita Polska"
+    ]
+  },
+  {
+    "code": "PT",
+    "name": "Portugal",
+    "official_name": "Portuguese Republic",
+    "continent": "Europe",
+    "lat": 39.5,
+    "lon": -8,
+    "tlds": [
+      ".pt"
+    ],
+    "capitals": [
+      "Lisbon"
+    ],
+    "aliases": [
+      "Portuguesa",
+      "Portuguese Republic",
+      "República Portuguesa"
+    ]
+  },
+  {
+    "code": "RO",
+    "name": "Romania",
+    "official_name": "Romania",
+    "continent": "Europe",
+    "lat": 46,
+    "lon": 25,
+    "tlds": [
+      ".ro"
+    ],
+    "capitals": [
+      "Bucharest"
+    ],
+    "aliases": [
+      "Rumania",
+      "Roumania",
+      "România"
+    ]
+  },
+  {
+    "code": "RU",
+    "name": "Russia",
+    "official_name": "Russian Federation",
+    "continent": "Europe",
+    "lat": 60,
+    "lon": 100,
+    "tlds": [
+      ".ru",
+      ".su"
+    ],
+    "capitals": [
+      "Moscow"
+    ],
+    "aliases": [
+      "Russian Federation",
+      "Российская Федерация"
+    ]
+  },
+  {
+    "code": "SM",
+    "name": "San Marino",
+    "official_name": "Most Serene Republic of San Marino",
+    "continent": "Europe",
+    "lat": 43.76666666,
+    "lon": 12.41666666,
+    "tlds": [
+      ".sm"
+    ],
+    "capitals": [
+      "City of San Marino"
+    ],
+    "aliases": [
+      "Republic of San Marino",
+      "Repubblica di San Marino"
+    ]
+  },
+  {
+    "code": "RS",
+    "name": "Serbia",
+    "official_name": "Republic of Serbia",
+    "continent": "Europe",
+    "lat": 44,
+    "lon": 21,
+    "tlds": [
+      ".rs"
+    ],
+    "capitals": [
+      "Belgrade"
+    ],
+    "aliases": [
+      "Srbija",
+      "Republika Srbija",
+      "Србија",
+      "Република Србија",
+      "Republic of Serbia"
+    ]
+  },
+  {
+    "code": "SK",
+    "name": "Slovakia",
+    "official_name": "Slovak Republic",
+    "continent": "Europe",
+    "lat": 48.66666666,
+    "lon": 19.5,
+    "tlds": [
+      ".sk"
+    ],
+    "capitals": [
+      "Bratislava"
+    ],
+    "aliases": [
+      "Slovak Republic",
+      "Slovenská republika"
+    ]
+  },
+  {
+    "code": "SI",
+    "name": "Slovenia",
+    "official_name": "Republic of Slovenia",
+    "continent": "Europe",
+    "lat": 46.11666666,
+    "lon": 14.81666666,
+    "tlds": [
+      ".si"
+    ],
+    "capitals": [
+      "Ljubljana"
+    ],
+    "aliases": [
+      "Republic of Slovenia",
+      "Republika Slovenija"
+    ]
+  },
+  {
+    "code": "ES",
+    "name": "Spain",
+    "official_name": "Kingdom of Spain",
+    "continent": "Europe",
+    "lat": 40,
+    "lon": -4,
+    "tlds": [
+      ".es"
+    ],
+    "capitals": [
+      "Madrid"
+    ],
+    "aliases": [
+      "Kingdom of Spain",
+      "Reino de España"
+    ]
+  },
+  {
+    "code": "SJ",
+    "name": "Svalbard and Jan Mayen",
+    "official_name": "Svalbard og Jan Mayen",
+    "continent": "Europe",
+    "lat": 78,
+    "lon": 20,
+    "tlds": [
+      ".sj"
+    ],
+    "capitals": [
+      "Longyearbyen"
+    ],
+    "aliases": [
+      "Svalbard and Jan Mayen Islands"
+    ]
+  },
+  {
+    "code": "SE",
+    "name": "Sweden",
+    "official_name": "Kingdom of Sweden",
+    "continent": "Europe",
+    "lat": 62,
+    "lon": 15,
+    "tlds": [
+      ".se"
+    ],
+    "capitals": [
+      "Stockholm"
+    ],
+    "aliases": [
+      "Kingdom of Sweden",
+      "Konungariket Sverige"
+    ]
+  },
+  {
+    "code": "CH",
+    "name": "Switzerland",
+    "official_name": "Swiss Confederation",
+    "continent": "Europe",
+    "lat": 47,
+    "lon": 8,
+    "tlds": [
+      ".ch"
+    ],
+    "capitals": [
+      "Bern"
+    ],
+    "aliases": [
+      "Swiss Confederation",
+      "Schweiz",
+      "Suisse",
+      "Svizzera",
+      "Svizra"
+    ]
+  },
+  {
+    "code": "UA",
+    "name": "Ukraine",
+    "official_name": "Ukraine",
+    "continent": "Europe",
+    "lat": 49,
+    "lon": 32,
+    "tlds": [
+      ".ua"
+    ],
+    "capitals": [
+      "Kyiv"
+    ],
+    "aliases": [
+      "Ukrayina"
+    ]
+  },
+  {
+    "code": "GB",
+    "name": "United Kingdom",
+    "official_name": "United Kingdom of Great Britain and Northern Ireland",
+    "continent": "Europe",
+    "lat": 54,
+    "lon": -2,
+    "tlds": [
+      ".uk"
+    ],
+    "capitals": [
+      "London"
+    ],
+    "aliases": [
+      "Great Britain"
+    ]
+  },
+  {
+    "code": "VA",
+    "name": "Vatican City",
+    "official_name": "Vatican City State",
+    "continent": "Europe",
+    "lat": 41.9,
+    "lon": 12.45,
+    "tlds": [
+      ".va"
+    ],
+    "capitals": [
+      "Vatican City"
+    ],
+    "aliases": [
+      "Holy See (Vatican City State)",
+      "Vatican City State",
+      "Vatican",
+      "Stato della Città del Vaticano"
+    ]
+  },
+  {
+    "code": "AX",
+    "name": "Åland Islands",
+    "official_name": "Åland Islands",
+    "continent": "Europe",
+    "lat": 60.116667,
+    "lon": 19.9,
+    "tlds": [
+      ".ax"
+    ],
+    "capitals": [
+      "Mariehamn"
+    ],
+    "aliases": [
+      "Aaland",
+      "Aland",
+      "Ahvenanmaa"
+    ]
+  },
+  {
+    "code": "AI",
+    "name": "Anguilla",
+    "official_name": "Anguilla",
+    "continent": "North America",
+    "lat": 18.25,
+    "lon": -63.16666666,
+    "tlds": [
+      ".ai"
+    ],
+    "capitals": [
+      "The Valley"
+    ],
+    "aliases": []
+  },
+  {
+    "code": "AG",
+    "name": "Antigua and Barbuda",
+    "official_name": "Antigua and Barbuda",
+    "continent": "North America",
+    "lat": 17.05,
+    "lon": -61.8,
+    "tlds": [
+      ".ag"
+    ],
+    "capitals": [
+      "Saint John's"
+    ],
+    "aliases": []
+  },
+  {
+    "code": "AW",
+    "name": "Aruba",
+    "official_name": "Aruba",
+    "continent": "North America",
+    "lat": 12.5,
+    "lon": -69.96666666,
+    "tlds": [
+      ".aw"
+    ],
+    "capitals": [
+      "Oranjestad"
+    ],
+    "aliases": []
+  },
+  {
+    "code": "BS",
+    "name": "Bahamas",
+    "official_name": "Commonwealth of the Bahamas",
+    "continent": "North America",
+    "lat": 24.25,
+    "lon": -76,
+    "tlds": [
+      ".bs"
+    ],
+    "capitals": [
+      "Nassau"
+    ],
+    "aliases": [
+      "Commonwealth of the Bahamas"
+    ]
+  },
+  {
+    "code": "BB",
+    "name": "Barbados",
+    "official_name": "Barbados",
+    "continent": "North America",
+    "lat": 13.16666666,
+    "lon": -59.53333333,
+    "tlds": [
+      ".bb"
+    ],
+    "capitals": [
+      "Bridgetown"
+    ],
+    "aliases": []
+  },
+  {
+    "code": "BZ",
+    "name": "Belize",
+    "official_name": "Belize",
+    "continent": "North America",
+    "lat": 17.25,
+    "lon": -88.75,
+    "tlds": [
+      ".bz"
+    ],
+    "capitals": [
+      "Belmopan"
+    ],
+    "aliases": []
+  },
+  {
+    "code": "BM",
+    "name": "Bermuda",
+    "official_name": "Bermuda",
+    "continent": "North America",
+    "lat": 32.33333333,
+    "lon": -64.75,
+    "tlds": [
+      ".bm"
+    ],
+    "capitals": [
+      "Hamilton"
+    ],
+    "aliases": [
+      "The Islands of Bermuda",
+      "The Bermudas",
+      "Somers Isles"
+    ]
+  },
+  {
+    "code": "VG",
+    "name": "British Virgin Islands",
+    "official_name": "Virgin Islands",
+    "continent": "North America",
+    "lat": 18.431383,
+    "lon": -64.62305,
+    "tlds": [
+      ".vg"
+    ],
+    "capitals": [
+      "Road Town"
+    ],
+    "aliases": [
+      "Virgin Islands, British"
+    ]
+  },
+  {
+    "code": "CA",
+    "name": "Canada",
+    "official_name": "Canada",
+    "continent": "North America",
+    "lat": 60,
+    "lon": -95,
+    "tlds": [
+      ".ca"
+    ],
+    "capitals": [
+      "Ottawa"
+    ],
+    "aliases": []
+  },
+  {
+    "code": "BQ",
+    "name": "Caribbean Netherlands",
+    "official_name": "Bonaire, Sint Eustatius and Saba",
+    "continent": "North America",
+    "lat": 12.18,
+    "lon": -68.25,
+    "tlds": [
+      ".bq",
+      ".nl"
+    ],
+    "capitals": [
+      "Kralendijk",
+      "Oranjestad",
+      "The Bottom"
+    ],
+    "aliases": [
+      "BES islands",
+      "Bonaire Sint Eustatius and Saba"
+    ]
+  },
+  {
+    "code": "KY",
+    "name": "Cayman Islands",
+    "official_name": "Cayman Islands",
+    "continent": "North America",
+    "lat": 19.5,
+    "lon": -80.5,
+    "tlds": [
+      ".ky"
+    ],
+    "capitals": [
+      "George Town"
+    ],
+    "aliases": []
+  },
+  {
+    "code": "CR",
+    "name": "Costa Rica",
+    "official_name": "Republic of Costa Rica",
+    "continent": "North America",
+    "lat": 10,
+    "lon": -84,
+    "tlds": [
+      ".cr"
+    ],
+    "capitals": [
+      "San José"
+    ],
+    "aliases": [
+      "Republic of Costa Rica",
+      "República de Costa Rica"
+    ]
+  },
+  {
+    "code": "CU",
+    "name": "Cuba",
+    "official_name": "Republic of Cuba",
+    "continent": "North America",
+    "lat": 21.5,
+    "lon": -80,
+    "tlds": [
+      ".cu"
+    ],
+    "capitals": [
+      "Havana"
+    ],
+    "aliases": [
+      "Republic of Cuba",
+      "República de Cuba"
+    ]
+  },
+  {
+    "code": "CW",
+    "name": "Curaçao",
+    "official_name": "Country of Curaçao",
+    "continent": "North America",
+    "lat": 12.116667,
+    "lon": -68.933333,
+    "tlds": [
+      ".cw"
+    ],
+    "capitals": [
+      "Willemstad"
+    ],
+    "aliases": [
+      "Curacao",
+      "Kòrsou",
+      "Country of Curaçao",
+      "Land Curaçao",
+      "Pais Kòrsou"
+    ]
+  },
+  {
+    "code": "DM",
+    "name": "Dominica",
+    "official_name": "Commonwealth of Dominica",
+    "continent": "North America",
+    "lat": 15.41666666,
+    "lon": -61.33333333,
+    "tlds": [
+      ".dm"
+    ],
+    "capitals": [
+      "Roseau"
+    ],
+    "aliases": [
+      "Dominique",
+      "Wai‘tu kubuli",
+      "Commonwealth of Dominica"
+    ]
+  },
+  {
+    "code": "DO",
+    "name": "Dominican Republic",
+    "official_name": "Dominican Republic",
+    "continent": "North America",
+    "lat": 19,
+    "lon": -70.66666666,
+    "tlds": [
+      ".do"
+    ],
+    "capitals": [
+      "Santo Domingo"
+    ],
+    "aliases": []
+  },
+  {
+    "code": "SV",
+    "name": "El Salvador",
+    "official_name": "Republic of El Salvador",
+    "continent": "North America",
+    "lat": 13.83333333,
+    "lon": -88.91666666,
+    "tlds": [
+      ".sv"
+    ],
+    "capitals": [
+      "San Salvador"
+    ],
+    "aliases": [
+      "Republic of El Salvador",
+      "República de El Salvador"
+    ]
+  },
+  {
+    "code": "GL",
+    "name": "Greenland",
+    "official_name": "Greenland",
+    "continent": "North America",
+    "lat": 72,
+    "lon": -40,
+    "tlds": [
+      ".gl"
+    ],
+    "capitals": [
+      "Nuuk"
+    ],
+    "aliases": [
+      "Grønland"
+    ]
+  },
+  {
+    "code": "GD",
+    "name": "Grenada",
+    "official_name": "Grenada",
+    "continent": "North America",
+    "lat": 12.11666666,
+    "lon": -61.66666666,
+    "tlds": [
+      ".gd"
+    ],
+    "capitals": [
+      "St. George's"
+    ],
+    "aliases": []
+  },
+  {
+    "code": "GP",
+    "name": "Guadeloupe",
+    "official_name": "Guadeloupe",
+    "continent": "North America",
+    "lat": 16.25,
+    "lon": -61.583333,
+    "tlds": [
+      ".gp"
+    ],
+    "capitals": [
+      "Basse-Terre"
+    ],
+    "aliases": [
+      "Gwadloup"
+    ]
+  },
+  {
+    "code": "GT",
+    "name": "Guatemala",
+    "official_name": "Republic of Guatemala",
+    "continent": "North America",
+    "lat": 15.5,
+    "lon": -90.25,
+    "tlds": [
+      ".gt"
+    ],
+    "capitals": [
+      "Guatemala City"
+    ],
+    "aliases": []
+  },
+  {
+    "code": "HT",
+    "name": "Haiti",
+    "official_name": "Republic of Haiti",
+    "continent": "North America",
+    "lat": 19,
+    "lon": -72.41666666,
+    "tlds": [
+      ".ht"
+    ],
+    "capitals": [
+      "Port-au-Prince"
+    ],
+    "aliases": [
+      "Republic of Haiti",
+      "République d'Haïti",
+      "Repiblik Ayiti"
+    ]
+  },
+  {
+    "code": "HN",
+    "name": "Honduras",
+    "official_name": "Republic of Honduras",
+    "continent": "North America",
+    "lat": 15,
+    "lon": -86.5,
+    "tlds": [
+      ".hn"
+    ],
+    "capitals": [
+      "Tegucigalpa"
+    ],
+    "aliases": [
+      "Republic of Honduras",
+      "República de Honduras"
+    ]
+  },
+  {
+    "code": "JM",
+    "name": "Jamaica",
+    "official_name": "Jamaica",
+    "continent": "North America",
+    "lat": 18.25,
+    "lon": -77.5,
+    "tlds": [
+      ".jm"
+    ],
+    "capitals": [
+      "Kingston"
+    ],
+    "aliases": []
+  },
+  {
+    "code": "MQ",
+    "name": "Martinique",
+    "official_name": "Martinique",
+    "continent": "North America",
+    "lat": 14.666667,
+    "lon": -61,
+    "tlds": [
+      ".mq"
+    ],
+    "capitals": [
+      "Fort-de-France"
+    ],
+    "aliases": []
+  },
+  {
+    "code": "MX",
+    "name": "Mexico",
+    "official_name": "United Mexican States",
+    "continent": "North America",
+    "lat": 23,
+    "lon": -102,
+    "tlds": [
+      ".mx"
+    ],
+    "capitals": [
+      "Mexico City"
+    ],
+    "aliases": [
+      "Mexicanos",
+      "United Mexican States",
+      "Estados Unidos Mexicanos"
+    ]
+  },
+  {
+    "code": "MS",
+    "name": "Montserrat",
+    "official_name": "Montserrat",
+    "continent": "North America",
+    "lat": 16.75,
+    "lon": -62.2,
+    "tlds": [
+      ".ms"
+    ],
+    "capitals": [
+      "Plymouth"
+    ],
+    "aliases": []
+  },
+  {
+    "code": "NI",
+    "name": "Nicaragua",
+    "official_name": "Republic of Nicaragua",
+    "continent": "North America",
+    "lat": 13,
+    "lon": -85,
+    "tlds": [
+      ".ni"
+    ],
+    "capitals": [
+      "Managua"
+    ],
+    "aliases": [
+      "Republic of Nicaragua",
+      "República de Nicaragua"
+    ]
+  },
+  {
+    "code": "PA",
+    "name": "Panama",
+    "official_name": "Republic of Panama",
+    "continent": "North America",
+    "lat": 9,
+    "lon": -80,
+    "tlds": [
+      ".pa"
+    ],
+    "capitals": [
+      "Panama City"
+    ],
+    "aliases": [
+      "Republic of Panama",
+      "República de Panamá"
+    ]
+  },
+  {
+    "code": "PR",
+    "name": "Puerto Rico",
+    "official_name": "Commonwealth of Puerto Rico",
+    "continent": "North America",
+    "lat": 18.25,
+    "lon": -66.5,
+    "tlds": [
+      ".pr"
+    ],
+    "capitals": [
+      "San Juan"
+    ],
+    "aliases": [
+      "Commonwealth of Puerto Rico",
+      "Estado Libre Asociado de Puerto Rico"
+    ]
+  },
+  {
+    "code": "BL",
+    "name": "Saint Barthélemy",
+    "official_name": "Collectivity of Saint Barthélemy",
+    "continent": "North America",
+    "lat": 18.5,
+    "lon": -63.41666666,
+    "tlds": [
+      ".bl"
+    ],
+    "capitals": [
+      "Gustavia"
+    ],
+    "aliases": [
+      "St. Barthelemy",
+      "Collectivity of Saint Barthélemy",
+      "Collectivité de Saint-Barthélemy"
+    ]
+  },
+  {
+    "code": "KN",
+    "name": "Saint Kitts and Nevis",
+    "official_name": "Federation of Saint Christopher and Nevis",
+    "continent": "North America",
+    "lat": 17.33333333,
+    "lon": -62.75,
+    "tlds": [
+      ".kn"
+    ],
+    "capitals": [
+      "Basseterre"
+    ],
+    "aliases": [
+      "Federation of Saint Christopher and Nevis"
+    ]
+  },
+  {
+    "code": "LC",
+    "name": "Saint Lucia",
+    "official_name": "Saint Lucia",
+    "continent": "North America",
+    "lat": 13.88333333,
+    "lon": -60.96666666,
+    "tlds": [
+      ".lc"
+    ],
+    "capitals": [
+      "Castries"
+    ],
+    "aliases": []
+  },
+  {
+    "code": "MF",
+    "name": "Saint Martin",
+    "official_name": "Saint Martin",
+    "continent": "North America",
+    "lat": 18.08333333,
+    "lon": -63.95,
+    "tlds": [
+      ".fr",
+      ".gp"
+    ],
+    "capitals": [
+      "Marigot"
+    ],
+    "aliases": [
+      "Collectivity of Saint Martin",
+      "Collectivité de Saint-Martin",
+      "Saint Martin (French part)"
+    ]
+  },
+  {
+    "code": "PM",
+    "name": "Saint Pierre and Miquelon",
+    "official_name": "Saint Pierre and Miquelon",
+    "continent": "North America",
+    "lat": 46.83333333,
+    "lon": -56.33333333,
+    "tlds": [
+      ".pm"
+    ],
+    "capitals": [
+      "Saint-Pierre"
+    ],
+    "aliases": [
+      "Collectivité territoriale de Saint-Pierre-et-Miquelon"
+    ]
+  },
+  {
+    "code": "VC",
+    "name": "Saint Vincent and the Grenadines",
+    "official_name": "Saint Vincent and the Grenadines",
+    "continent": "North America",
+    "lat": 13.25,
+    "lon": -61.2,
+    "tlds": [
+      ".vc"
+    ],
+    "capitals": [
+      "Kingstown"
+    ],
+    "aliases": []
+  },
+  {
+    "code": "SX",
+    "name": "Sint Maarten",
+    "official_name": "Sint Maarten",
+    "continent": "North America",
+    "lat": 18.033333,
+    "lon": -63.05,
+    "tlds": [
+      ".sx"
+    ],
+    "capitals": [
+      "Philipsburg"
+    ],
+    "aliases": [
+      "Sint Maarten (Dutch part)"
+    ]
+  },
+  {
+    "code": "TT",
+    "name": "Trinidad and Tobago",
+    "official_name": "Republic of Trinidad and Tobago",
+    "continent": "North America",
+    "lat": 11,
+    "lon": -61,
+    "tlds": [
+      ".tt"
+    ],
+    "capitals": [
+      "Port of Spain"
+    ],
+    "aliases": [
+      "Republic of Trinidad and Tobago"
+    ]
+  },
+  {
+    "code": "TC",
+    "name": "Turks and Caicos Islands",
+    "official_name": "Turks and Caicos Islands",
+    "continent": "North America",
+    "lat": 21.75,
+    "lon": -71.58333333,
+    "tlds": [
+      ".tc"
+    ],
+    "capitals": [
+      "Cockburn Town"
+    ],
+    "aliases": []
+  },
+  {
+    "code": "US",
+    "name": "United States",
+    "official_name": "United States of America",
+    "continent": "North America",
+    "lat": 38,
+    "lon": -97,
+    "tlds": [
+      ".us"
+    ],
+    "capitals": [
+      "Washington D.C."
+    ],
+    "aliases": [
+      "United States of America"
+    ]
+  },
+  {
+    "code": "UM",
+    "name": "United States Minor Outlying Islands",
+    "official_name": "United States Minor Outlying Islands",
+    "continent": "North America",
+    "lat": 19.3,
+    "lon": 166.633333,
+    "tlds": [
+      ".us"
+    ],
+    "capitals": [],
+    "aliases": []
+  },
+  {
+    "code": "VI",
+    "name": "United States Virgin Islands",
+    "official_name": "Virgin Islands of the United States",
+    "continent": "North America",
+    "lat": 18.35,
+    "lon": -64.933333,
+    "tlds": [
+      ".vi"
+    ],
+    "capitals": [
+      "Charlotte Amalie"
+    ],
+    "aliases": [
+      "Virgin Islands, U.S."
+    ]
+  },
+  {
+    "code": "AS",
+    "name": "American Samoa",
+    "official_name": "American Samoa",
+    "continent": "Oceania",
+    "lat": -14.33333333,
+    "lon": -170,
+    "tlds": [
+      ".as"
+    ],
+    "capitals": [
+      "Pago Pago"
+    ],
+    "aliases": [
+      "Amerika Sāmoa",
+      "Amelika Sāmoa",
+      "Sāmoa Amelika"
+    ]
+  },
+  {
+    "code": "AU",
+    "name": "Australia",
+    "official_name": "Commonwealth of Australia",
+    "continent": "Oceania",
+    "lat": -27,
+    "lon": 133,
+    "tlds": [
+      ".au"
+    ],
+    "capitals": [
+      "Canberra"
+    ],
+    "aliases": []
+  },
+  {
+    "code": "CX",
+    "name": "Christmas Island",
+    "official_name": "Territory of Christmas Island",
+    "continent": "Oceania",
+    "lat": -10.5,
+    "lon": 105.66666666,
+    "tlds": [
+      ".cx"
+    ],
+    "capitals": [
+      "Flying Fish Cove"
+    ],
+    "aliases": [
+      "Territory of Christmas Island"
+    ]
+  },
+  {
+    "code": "CC",
+    "name": "Cocos (Keeling) Islands",
+    "official_name": "Territory of the Cocos (Keeling) Islands",
+    "continent": "Oceania",
+    "lat": -12.5,
+    "lon": 96.83333333,
+    "tlds": [
+      ".cc"
+    ],
+    "capitals": [
+      "West Island"
+    ],
+    "aliases": [
+      "Keeling Islands",
+      "Cocos Islands"
+    ]
+  },
+  {
+    "code": "CK",
+    "name": "Cook Islands",
+    "official_name": "Cook Islands",
+    "continent": "Oceania",
+    "lat": -21.23333333,
+    "lon": -159.76666666,
+    "tlds": [
+      ".ck"
+    ],
+    "capitals": [
+      "Avarua"
+    ],
+    "aliases": [
+      "Kūki 'Āirani"
+    ]
+  },
+  {
+    "code": "FJ",
+    "name": "Fiji",
+    "official_name": "Republic of Fiji",
+    "continent": "Oceania",
+    "lat": -18,
+    "lon": 175,
+    "tlds": [
+      ".fj"
+    ],
+    "capitals": [
+      "Suva"
+    ],
+    "aliases": [
+      "Republic of Fiji",
+      "Matanitu ko Viti",
+      "Fijī Gaṇarājya"
+    ]
+  },
+  {
+    "code": "PF",
+    "name": "French Polynesia",
+    "official_name": "French Polynesia",
+    "continent": "Oceania",
+    "lat": -15,
+    "lon": -140,
+    "tlds": [
+      ".pf"
+    ],
+    "capitals": [
+      "Papeetē"
+    ],
+    "aliases": [
+      "Polynésie française",
+      "French Polynesia",
+      "Pōrīnetia Farāni"
+    ]
+  },
+  {
+    "code": "GU",
+    "name": "Guam",
+    "official_name": "Guam",
+    "continent": "Oceania",
+    "lat": 13.46666666,
+    "lon": 144.78333333,
+    "tlds": [
+      ".gu"
+    ],
+    "capitals": [
+      "Hagåtña"
+    ],
+    "aliases": [
+      "Guåhån"
+    ]
+  },
+  {
+    "code": "KI",
+    "name": "Kiribati",
+    "official_name": "Independent and Sovereign Republic of Kiribati",
+    "continent": "Oceania",
+    "lat": 1.41666666,
+    "lon": 173,
+    "tlds": [
+      ".ki"
+    ],
+    "capitals": [
+      "South Tarawa"
+    ],
+    "aliases": [
+      "Republic of Kiribati",
+      "Ribaberiki Kiribati"
+    ]
+  },
+  {
+    "code": "MH",
+    "name": "Marshall Islands",
+    "official_name": "Republic of the Marshall Islands",
+    "continent": "Oceania",
+    "lat": 9,
+    "lon": 168,
+    "tlds": [
+      ".mh"
+    ],
+    "capitals": [
+      "Majuro"
+    ],
+    "aliases": [
+      "Republic of the Marshall Islands",
+      "Aolepān Aorōkin M̧ajeļ"
+    ]
+  },
+  {
+    "code": "FM",
+    "name": "Micronesia",
+    "official_name": "Federated States of Micronesia",
+    "continent": "Oceania",
+    "lat": 6.91666666,
+    "lon": 158.25,
+    "tlds": [
+      ".fm"
+    ],
+    "capitals": [
+      "Palikir"
+    ],
+    "aliases": [
+      "Federated States of Micronesia",
+      "Micronesia, Federated States of"
+    ]
+  },
+  {
+    "code": "NR",
+    "name": "Nauru",
+    "official_name": "Republic of Nauru",
+    "continent": "Oceania",
+    "lat": -0.53333333,
+    "lon": 166.91666666,
+    "tlds": [
+      ".nr"
+    ],
+    "capitals": [
+      "Yaren"
+    ],
+    "aliases": [
+      "Naoero",
+      "Pleasant Island",
+      "Republic of Nauru",
+      "Ripublik Naoero"
+    ]
+  },
+  {
+    "code": "NC",
+    "name": "New Caledonia",
+    "official_name": "New Caledonia",
+    "continent": "Oceania",
+    "lat": -21.5,
+    "lon": 165.5,
+    "tlds": [
+      ".nc"
+    ],
+    "capitals": [
+      "Nouméa"
+    ],
+    "aliases": []
+  },
+  {
+    "code": "NZ",
+    "name": "New Zealand",
+    "official_name": "New Zealand",
+    "continent": "Oceania",
+    "lat": -41,
+    "lon": 174,
+    "tlds": [
+      ".nz"
+    ],
+    "capitals": [
+      "Wellington"
+    ],
+    "aliases": [
+      "Aotearoa"
+    ]
+  },
+  {
+    "code": "NU",
+    "name": "Niue",
+    "official_name": "Niue",
+    "continent": "Oceania",
+    "lat": -19.03333333,
+    "lon": -169.86666666,
+    "tlds": [
+      ".nu"
+    ],
+    "capitals": [
+      "Alofi"
+    ],
+    "aliases": []
+  },
+  {
+    "code": "NF",
+    "name": "Norfolk Island",
+    "official_name": "Territory of Norfolk Island",
+    "continent": "Oceania",
+    "lat": -29.03333333,
+    "lon": 167.95,
+    "tlds": [
+      ".nf"
+    ],
+    "capitals": [
+      "Kingston"
+    ],
+    "aliases": [
+      "Territory of Norfolk Island",
+      "Teratri of Norf'k Ailen"
+    ]
+  },
+  {
+    "code": "MP",
+    "name": "Northern Mariana Islands",
+    "official_name": "Commonwealth of the Northern Mariana Islands",
+    "continent": "Oceania",
+    "lat": 15.2,
+    "lon": 145.75,
+    "tlds": [
+      ".mp"
+    ],
+    "capitals": [
+      "Saipan"
+    ],
+    "aliases": [
+      "Commonwealth of the Northern Mariana Islands",
+      "Sankattan Siha Na Islas Mariånas"
+    ]
+  },
+  {
+    "code": "PW",
+    "name": "Palau",
+    "official_name": "Republic of Palau",
+    "continent": "Oceania",
+    "lat": 7.5,
+    "lon": 134.5,
+    "tlds": [
+      ".pw"
+    ],
+    "capitals": [
+      "Ngerulmud"
+    ],
+    "aliases": [
+      "Republic of Palau",
+      "Beluu er a Belau"
+    ]
+  },
+  {
+    "code": "PG",
+    "name": "Papua New Guinea",
+    "official_name": "Independent State of Papua New Guinea",
+    "continent": "Oceania",
+    "lat": -6,
+    "lon": 147,
+    "tlds": [
+      ".pg"
+    ],
+    "capitals": [
+      "Port Moresby"
+    ],
+    "aliases": [
+      "Independent State of Papua New Guinea",
+      "Independen Stet bilong Papua Niugini"
+    ]
+  },
+  {
+    "code": "PN",
+    "name": "Pitcairn Islands",
+    "official_name": "Pitcairn Group of Islands",
+    "continent": "Oceania",
+    "lat": -25.06666666,
+    "lon": -130.1,
+    "tlds": [
+      ".pn"
+    ],
+    "capitals": [
+      "Adamstown"
+    ],
+    "aliases": [
+      "Pitcairn",
+      "Pitcairn Henderson Ducie and Oeno Islands"
+    ]
+  },
+  {
+    "code": "WS",
+    "name": "Samoa",
+    "official_name": "Independent State of Samoa",
+    "continent": "Oceania",
+    "lat": -13.58333333,
+    "lon": -172.33333333,
+    "tlds": [
+      ".ws"
+    ],
+    "capitals": [
+      "Apia"
+    ],
+    "aliases": [
+      "Independent State of Samoa",
+      "Malo Saʻoloto Tutoʻatasi o Sāmoa"
+    ]
+  },
+  {
+    "code": "SB",
+    "name": "Solomon Islands",
+    "official_name": "Solomon Islands",
+    "continent": "Oceania",
+    "lat": -8,
+    "lon": 159,
+    "tlds": [
+      ".sb"
+    ],
+    "capitals": [
+      "Honiara"
+    ],
+    "aliases": []
+  },
+  {
+    "code": "TK",
+    "name": "Tokelau",
+    "official_name": "Tokelau",
+    "continent": "Oceania",
+    "lat": -9,
+    "lon": -172,
+    "tlds": [
+      ".tk"
+    ],
+    "capitals": [
+      "Fakaofo"
+    ],
+    "aliases": []
+  },
+  {
+    "code": "TO",
+    "name": "Tonga",
+    "official_name": "Kingdom of Tonga",
+    "continent": "Oceania",
+    "lat": -20,
+    "lon": -175,
+    "tlds": [
+      ".to"
+    ],
+    "capitals": [
+      "Nuku'alofa"
+    ],
+    "aliases": []
+  },
+  {
+    "code": "TV",
+    "name": "Tuvalu",
+    "official_name": "Tuvalu",
+    "continent": "Oceania",
+    "lat": -8,
+    "lon": 178,
+    "tlds": [
+      ".tv"
+    ],
+    "capitals": [
+      "Funafuti"
+    ],
+    "aliases": []
+  },
+  {
+    "code": "VU",
+    "name": "Vanuatu",
+    "official_name": "Republic of Vanuatu",
+    "continent": "Oceania",
+    "lat": -16,
+    "lon": 167,
+    "tlds": [
+      ".vu"
+    ],
+    "capitals": [
+      "Port Vila"
+    ],
+    "aliases": [
+      "Republic of Vanuatu",
+      "Ripablik blong Vanuatu",
+      "République de Vanuatu"
+    ]
+  },
+  {
+    "code": "WF",
+    "name": "Wallis and Futuna",
+    "official_name": "Territory of the Wallis and Futuna Islands",
+    "continent": "Oceania",
+    "lat": -13.3,
+    "lon": -176.2,
+    "tlds": [
+      ".wf"
+    ],
+    "capitals": [
+      "Mata-Utu"
+    ],
+    "aliases": [
+      "Territory of the Wallis and Futuna Islands",
+      "Territoire des îles Wallis et Futuna"
+    ]
+  },
+  {
+    "code": "AR",
+    "name": "Argentina",
+    "official_name": "Argentine Republic",
+    "continent": "South America",
+    "lat": -34,
+    "lon": -64,
+    "tlds": [
+      ".ar"
+    ],
+    "capitals": [
+      "Buenos Aires"
+    ],
+    "aliases": [
+      "Argentine Republic",
+      "República Argentina"
+    ]
+  },
+  {
+    "code": "BO",
+    "name": "Bolivia",
+    "official_name": "Plurinational State of Bolivia",
+    "continent": "South America",
+    "lat": -17,
+    "lon": -65,
+    "tlds": [
+      ".bo"
+    ],
+    "capitals": [
+      "Sucre"
+    ],
+    "aliases": [
+      "Buliwya",
+      "Wuliwya",
+      "Bolivia, Plurinational State of",
+      "Plurinational State of Bolivia",
+      "Estado Plurinacional de Bolivia",
+      "Buliwya Mamallaqta",
+      "Wuliwya Suyu",
+      "Tetã Volívia"
+    ]
+  },
+  {
+    "code": "BR",
+    "name": "Brazil",
+    "official_name": "Federative Republic of Brazil",
+    "continent": "South America",
+    "lat": -10,
+    "lon": -55,
+    "tlds": [
+      ".br"
+    ],
+    "capitals": [
+      "Brasília"
+    ],
+    "aliases": [
+      "Brasil",
+      "Federative Republic of Brazil",
+      "República Federativa do Brasil"
+    ]
+  },
+  {
+    "code": "CL",
+    "name": "Chile",
+    "official_name": "Republic of Chile",
+    "continent": "South America",
+    "lat": -30,
+    "lon": -71,
+    "tlds": [
+      ".cl"
+    ],
+    "capitals": [
+      "Santiago"
+    ],
+    "aliases": [
+      "Republic of Chile",
+      "República de Chile"
+    ]
+  },
+  {
+    "code": "CO",
+    "name": "Colombia",
+    "official_name": "Republic of Colombia",
+    "continent": "South America",
+    "lat": 4,
+    "lon": -72,
+    "tlds": [
+      ".co"
+    ],
+    "capitals": [
+      "Bogotá"
+    ],
+    "aliases": [
+      "Republic of Colombia",
+      "República de Colombia"
+    ]
+  },
+  {
+    "code": "EC",
+    "name": "Ecuador",
+    "official_name": "Republic of Ecuador",
+    "continent": "South America",
+    "lat": -2,
+    "lon": -77.5,
+    "tlds": [
+      ".ec"
+    ],
+    "capitals": [
+      "Quito"
+    ],
+    "aliases": [
+      "Republic of Ecuador",
+      "República del Ecuador"
+    ]
+  },
+  {
+    "code": "FK",
+    "name": "Falkland Islands",
+    "official_name": "Falkland Islands",
+    "continent": "South America",
+    "lat": -51.75,
+    "lon": -59,
+    "tlds": [
+      ".fk"
+    ],
+    "capitals": [
+      "Stanley"
+    ],
+    "aliases": [
+      "Islas Malvinas",
+      "Falkland Islands (Malvinas)"
+    ]
+  },
+  {
+    "code": "GF",
+    "name": "French Guiana",
+    "official_name": "Guiana",
+    "continent": "South America",
+    "lat": 4,
+    "lon": -53,
+    "tlds": [
+      ".gf"
+    ],
+    "capitals": [
+      "Cayenne"
+    ],
+    "aliases": [
+      "Guiana",
+      "Guyane"
+    ]
+  },
+  {
+    "code": "GY",
+    "name": "Guyana",
+    "official_name": "Co-operative Republic of Guyana",
+    "continent": "South America",
+    "lat": 5,
+    "lon": -59,
+    "tlds": [
+      ".gy"
+    ],
+    "capitals": [
+      "Georgetown"
+    ],
+    "aliases": [
+      "Co-operative Republic of Guyana"
+    ]
+  },
+  {
+    "code": "PY",
+    "name": "Paraguay",
+    "official_name": "Republic of Paraguay",
+    "continent": "South America",
+    "lat": -23,
+    "lon": -58,
+    "tlds": [
+      ".py"
+    ],
+    "capitals": [
+      "Asunción"
+    ],
+    "aliases": [
+      "Republic of Paraguay",
+      "República del Paraguay",
+      "Tetã Paraguái"
+    ]
+  },
+  {
+    "code": "PE",
+    "name": "Peru",
+    "official_name": "Republic of Peru",
+    "continent": "South America",
+    "lat": -10,
+    "lon": -76,
+    "tlds": [
+      ".pe"
+    ],
+    "capitals": [
+      "Lima"
+    ],
+    "aliases": [
+      "Republic of Peru",
+      "República del Perú"
+    ]
+  },
+  {
+    "code": "SR",
+    "name": "Suriname",
+    "official_name": "Republic of Suriname",
+    "continent": "South America",
+    "lat": 4,
+    "lon": -56,
+    "tlds": [
+      ".sr"
+    ],
+    "capitals": [
+      "Paramaribo"
+    ],
+    "aliases": [
+      "Sarnam",
+      "Sranangron",
+      "Republic of Suriname",
+      "Republiek Suriname"
+    ]
+  },
+  {
+    "code": "UY",
+    "name": "Uruguay",
+    "official_name": "Oriental Republic of Uruguay",
+    "continent": "South America",
+    "lat": -33,
+    "lon": -56,
+    "tlds": [
+      ".uy"
+    ],
+    "capitals": [
+      "Montevideo"
+    ],
+    "aliases": [
+      "Oriental Republic of Uruguay",
+      "República Oriental del Uruguay"
+    ]
+  },
+  {
+    "code": "VE",
+    "name": "Venezuela",
+    "official_name": "Bolivarian Republic of Venezuela",
+    "continent": "South America",
+    "lat": 8,
+    "lon": -66,
+    "tlds": [
+      ".ve"
+    ],
+    "capitals": [
+      "Caracas"
+    ],
+    "aliases": [
+      "Bolivarian Republic of Venezuela",
+      "Venezuela, Bolivarian Republic of",
+      "República Bolivariana de Venezuela"
+    ]
+  }
+]

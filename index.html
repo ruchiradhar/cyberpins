@@ -1,0 +1,104 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#071411" />
+  <meta name="description" content="A global, source-linked view of reported cybersecurity incidents." />
+  <title>CyberPins — Global cyber incident tracker</title>
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="stylesheet" href="map.css" />
+  <link rel="stylesheet" href="archive.css" />
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="#" aria-label="CyberPins home">
+      <span class="brand-mark"><i></i><i></i><i></i></span>
+      <span>CYBERPINS</span>
+    </a>
+    <div class="header-meta">
+      <span class="live-pill"><i></i> Regular updates</span>
+      <span id="last-updated">Updated —</span>
+      <button class="icon-button" id="about-button" aria-label="About this data">?</button>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="eyebrow">GLOBAL CYBERSECURITY NEWS / 7-DAY VIEW</div>
+      <div class="hero-row">
+        <div>
+          <h1>The world’s cybersecurity news,<br><em>tracked and pinned across the globe.</em></h1>
+        </div>
+        <div class="metrics" aria-label="Current cybersecurity news summary">
+          <div><strong id="metric-total">0</strong><span>Unique reports this week<br><small>One report can be associated with any country it mentions</small></span></div>
+          <div><strong id="metric-countries">0</strong><span>Mentioned Countries</span></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="map-panel">
+      <div class="map-toolbar">
+        <nav class="map-tabs" id="map-tabs" aria-label="Map region"></nav>
+        <div class="legend">
+          <span><i class="dot confirmed"></i>Mentioned Countries</span>
+          <span id="map-mode">All countries · number = reports</span>
+        </div>
+      </div>
+      <div class="map-wrap" id="map-wrap">
+        <svg id="incident-map" viewBox="0 0 1200 600" role="img" aria-label="World map showing reported cyber incidents">
+          <defs>
+            <radialGradient id="ocean-glow"><stop offset="0" stop-color="#1d3830"/><stop offset="1" stop-color="#10231e"/></radialGradient>
+            <filter id="pin-shadow" x="-100%" y="-100%" width="300%" height="300%"><feDropShadow dx="0" dy="3" stdDeviation="4" flood-color="#000" flood-opacity=".65"/></filter>
+            <clipPath id="continent-detail-clip"><rect x="120" y="54" width="960" height="492" rx="4"/></clipPath>
+          </defs>
+          <rect width="1200" height="600" fill="url(#ocean-glow)"/>
+          <g id="map-graticule"></g>
+          <g id="map-countries"></g>
+          <g id="map-detail"></g>
+          <g id="map-pins"></g>
+        </svg>
+        <div id="map-popup" class="map-popup" hidden></div>
+      </div>
+      <div class="map-caption"><span>DATA COVERAGE</span><b id="coverage-text">—</b><span class="spacer"></span><span>Map: Natural Earth · Click a pin to inspect</span></div>
+    </section>
+
+    <section class="explore" id="explore">
+      <div class="section-heading">
+        <div><span class="eyebrow">NEWS ARCHIVE</span><h2>Explore by country</h2></div>
+        <label class="search"><span>⌕</span><input id="search" type="search" placeholder="Search by country" aria-label="Search countries" autocomplete="off" /></label>
+      </div>
+      <nav class="continent-tabs" id="continent-tabs" aria-label="Continents"></nav>
+      <div class="archive-grid">
+        <aside class="country-panel">
+          <div class="panel-title"><span>COUNTRIES</span><span id="country-count">0</span></div>
+          <div id="country-list" class="country-list"></div>
+        </aside>
+        <div class="incident-panel">
+          <div class="archive-controls">
+            <span>Timeline</span>
+            <div class="archive-range" id="archive-range" role="group" aria-label="Archive timeline">
+              <button data-archive-days="7">7 days</button>
+              <button data-archive-days="30">30 days</button>
+              <button class="active" data-archive-days="90">3 months</button>
+            </div>
+          </div>
+          <div class="country-header" id="country-header"></div>
+          <div class="incident-list" id="incident-list"></div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer><div class="brand">CYBERPINS</div><p>Public-report links, not an official record. Always verify reports with the publisher.<br><small>CyberPins stores GDELT-supplied headlines, but no article body text, summaries, or images. <a href="mailto:rudh@di.ku.dk?subject=CyberPins%20takedown%20request">Request a correction or removal ↗</a></small></p><a href="https://github.com/ruchiradhar/cybertracker" target="_blank" rel="noreferrer">View code ↗</a></footer>
+
+  <dialog id="about-dialog">
+    <button id="close-dialog" aria-label="Close">×</button>
+    <span class="eyebrow">ABOUT THE DATA</span>
+    <h2>Signals, not verdicts.</h2>
+    <p>CyberPins is a noncommercial index of cybersecurity news links discovered through GDELT. It displays headlines and links to the original publishers, but does not republish article body text, summaries, or images.</p>
+    <p>Entries are automated news signals, not verified incidents. One report can be associated with any country it mentions, and a mapped country is not necessarily where an incident occurred; pins represent countries, not precise locations. Please verify reports using the original publisher URLs provided.</p>
+  </dialog>
+  <script src="app.js" type="module"></script>
+</body>
+</html>

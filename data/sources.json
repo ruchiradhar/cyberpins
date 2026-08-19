@@ -1,0 +1,25 @@
+{
+  "reviewed_at": "2026-08-19",
+  "sources": {
+    "gdelt": {
+      "status": "approved",
+      "usage": "Discovery metadata, GDELT-supplied headlines, and direct publisher URLs",
+      "stored_fields": ["source_url", "publisher_domain", "gdelt_observation_date", "headline", "discovery_provenance"],
+      "excluded_fields": ["article_text", "article_summary", "article_image"],
+      "terms_url": "https://www.gdeltproject.org/data.html",
+      "review_frequency_days": 90
+    },
+    "mledoze-countries": {
+      "status": "approved",
+      "usage": "Country names and geographic metadata",
+      "license": "ODbL-1.0",
+      "source_url": "https://github.com/mledoze/countries"
+    },
+    "natural-earth": {
+      "status": "approved",
+      "usage": "Map geometry",
+      "license": "Public domain",
+      "source_url": "https://www.naturalearthdata.com/"
+    }
+  }
+}

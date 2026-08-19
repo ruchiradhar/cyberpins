@@ -1,0 +1,8 @@
+{
+  "updated_at": null,
+  "mode": "gdelt-metadata",
+  "schema_version": 3,
+  "window_days": 30,
+  "content_policy": "GDELT-supplied headlines, link metadata, and CyberPins-authored classifications; no article text, summaries, or images.",
+  "incidents": []
+}

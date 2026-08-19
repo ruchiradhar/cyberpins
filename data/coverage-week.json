@@ -1,0 +1,2857 @@
+{
+  "updated_at": "2026-08-19T08:52:54.404169+00:00",
+  "query_window_days": 7,
+  "dataset_window_days": 7,
+  "countries_expected": 245,
+  "countries_scanned": 245,
+  "countries_failed": 149,
+  "providers": [
+    "gdelt-doc"
+  ],
+  "coverage": {
+    "AO": {
+      "country": "Angola",
+      "continent": "Africa",
+      "providers": {
+        "gdelt-doc": {
+          "status": "error",
+          "error": "HTTP Error 429: Too Many Requests",
+          "results": 0
+        }
+      },
+      "results": 0
+    },
+    "BJ": {
+      "country": "Benin",
+      "continent": "Africa",
+      "providers": {
+        "gdelt-doc": {
+          "status": "error",
+          "error": "HTTP Error 429: Too Many Requests",
+          "results": 0
+        }
+      },
+      "results": 0
+    },
+    "DZ": {
+      "country": "Algeria",
+      "continent": "Africa",
+      "providers": {
+        "gdelt-doc": {
+          "status": "ok",
+          "results": 2
+        }
+      },
+      "results": 2
+    },
+    "BF": {
+      "country": "Burkina Faso",
+      "continent": "Africa",
+      "providers": {
+        "gdelt-doc": {
+          "status": "error",
+          "error": "HTTP Error 429: Too Many Requests",
+          "results": 0
+        }
+      },
+      "results": 0
+    },
+    "BW": {
+      "country": "Botswana",
+      "continent": "Africa",
+      "providers": {
+        "gdelt-doc": {
+          "status": "error",
+          "error": "HTTP Error 429: Too Many Requests",
+          "results": 0
+        }
+      },
+      "results": 0
+    },
+    "IO": {
+      "country": "British Indian Ocean Territory",
+      "continent": "Africa",
+      "providers": {
+        "gdelt-doc": {
+          "status": "error",
+          "error": "HTTP Error 429: Too Many Requests",
+          "results": 0
+        }
+      },
+      "results": 0
+    },
+    "CM": {
+      "country": "Cameroon",
+      "continent": "Africa",
+      "providers": {
+        "gdelt-doc": {
+          "status": "error",
+          "error": "HTTP Error 429: Too Many Requests",
+          "results": 0
+        }
+      },
+      "results": 0
+    },
+    "BI": {
+      "country": "Burundi",
+      "continent": "Africa",
+      "providers": {
+        "gdelt-doc": {
+          "status": "ok",
+          "results": 0
+        }
+      },
+      "results": 0
+    },
+    "CV": {
+      "country": "Cape Verde",
+      "continent": "Africa",
+      "providers": {
+        "gdelt-doc": {
+          "status": "error",
+          "error": "HTTP Error 429: Too Many Requests",
+          "results": 0
+        }
+      },
+      "results": 0
+    },
+    "CF": {
+      "country": "Central African Republic",
+      "continent": "Africa",
+      "providers": {
+        "gdelt-doc": {
+          "status": "error",
+          "error": "HTTP Error 429: Too Many Requests",
+          "results": 0
+        }
+      },
+      "results": 0
+    },
+    "TD": {
+      "country": "Chad",
+      "continent": "Africa",
+      "providers": {
+        "gdelt-doc": {
+          "status": "error",
+          "error": "HTTP Error 429: Too Many Requests",
+          "results": 0
+        }
+      },
+      "results": 0
+    },
+    "KM": {
+      "country": "Comoros",
+      "continent": "Africa",
+      "providers": {
+        "gdelt-doc": {
+          "status": "ok",
+          "results": 0
+        }
+      },
+      "results": 0
+    },
+    "CG": {
+      "country": "Congo",
+      "continent": "Africa",
+      "providers": {
+        "gdelt-doc": {
+          "status": "error",
+          "error": "HTTP Error 429: Too Many Requests",
+          "results": 0
+        }
+      },
+      "results": 0
+    },
+    "CD": {
+      "country": "DR Congo",
+      "continent": "Africa",
+      "providers": {
+        "gdelt-doc": {
+          "status": "ok",
+          "results": 1
+        }
+      },
+      "results": 1
+    },
+    "DJ": {
+      "country": "Djibouti",
+      "continent": "Africa",
+      "providers": {
+        "gdelt-doc": {
+          "status": "error",
+          "error": "HTTP Error 429: Too Many Requests",
+          "results": 0
+        }
+      },
+      "results": 0
+    },
+    "GQ": {
+      "country": "Equatorial Guinea",
+      "continent": "Africa",
+      "providers": {
+        "gdelt-doc": {
+          "status": "error",
+          "error": "HTTP Error 429: Too Many Requests",
+          "results": 0
+        }
+      },
+      "results": 0
+    },
+    "EG": {
+      "country": "Egypt",
+      "continent": "Africa",
+      "providers": {
+        "gdelt-doc": {
+          "status": "ok",
+          "results": 9
+        }
+      },
+      "results": 9
+    },
+    "ER": {
+      "country": "Eritrea",
+      "continent": "Africa",
+      "providers": {
+        "gdelt-doc": {
+          "status": "error",
+          "error": "HTTP Error 429: Too Many Requests",
+          "results": 0
+        }
+      },
+      "results": 0
+    },
+    "SZ": {
+      "country": "Eswatini",
+      "continent": "Africa",
+      "providers": {
+        "gdelt-doc": {
+          "status": "error",
+          "error": "HTTP Error 429: Too Many Requests",
+          "results": 0
+        }
+      },
+      "results": 0
+    },
+    "GA": {
+      "country": "Gabon",
+      "continent": "Africa",
+      "providers": {
+        "gdelt-doc": {
+          "status": "ok",
+          "results": 0
+        }
+      },
+      "results": 0
+    },
+    "ET": {
+      "country": "Ethiopia",
+      "continent": "Africa",
+      "providers": {
+        "gdelt-doc": {
+          "status": "error",
+          "error": "HTTP Error 429: Too Many Requests",
+          "results": 0
+        }
+      },
+      "results": 0
+    },
+    "GH": {
+      "country": "Ghana",
+      "continent": "Africa",
+      "providers": {
+        "gdelt-doc": {
+          "status": "error",
+          "error": "HTTP Error 429: Too Many Requests",
+          "results": 0
+        }
+      },
+      "results": 0
+    },
+    "GN": {
+      "country": "Guinea",
+      "continent": "Africa",
+      "providers": {
+        "gdelt-doc": {
+          "status": "ok",
+          "results": 1
+        }
+      },
+      "results": 1
+    },
+    "GM": {
+      "country": "Gambia",
+      "continent": "Africa",
+      "providers": {
+        "gdelt-doc": {
+          "status": "error",
+          "error": "HTTP Error 429: Too Many Requests",
+          "results": 0
+        }
+      },
+      "results": 0
+    },
+    "GW": {
+      "country": "Guinea-Bissau",
+      "continent": "Africa",
+      "providers": {
+        "gdelt-doc": {
+          "status": "ok",
+          "results": 0
+        }
+      },
+      "results": 0
+    },
+    "KE": {
+      "country": "Kenya",
+      "continent": "Africa",
+      "providers": {
+        "gdelt-doc": {
+          "status": "ok",
+          "results": 9
+        }
+      },
+      "results": 9
+    },
+    "CI": {
+      "country": "Ivory Coast",
+      "continent": "Africa",
+      "providers": {
+        "gdelt-doc": {
+          "status": "ok",
+          "results": 0
+        }
+      },
+      "results": 0
+    },
+    "LR": {
+      "country": "Liberia",
+      "continent": "Africa",
+      "providers": {
+        "gdelt-doc": {
+          "status": "ok",
+          "results": 2
+        }
+      },
+      "results": 2
+    },
+    "MG": {
+      "country": "Madagascar",
+      "continent": "Africa",
+      "providers": {
+        "gdelt-doc": {
+          "status": "ok",
+          "results": 0
+        }
+      },
+      "results": 0
+    },
+    "LY": {
+      "country": "Libya",
+      "continent": "Africa",
+      "providers": {
+        "gdelt-doc": {
+          "status": "ok",
+          "results": 4
+        }
+      },
+      "results": 4
+    },
+    "LS": {
+      "country": "Lesotho",
+      "continent": "Africa",
+      "providers": {
+        "gdelt-doc": {
+          "status": "error",
+          "error": "HTTP Error 429: Too Many Requests",
+          "results": 0
+        }
+      },
+      "results": 0
+    },
+    "MW": {
+      "country": "Malawi",
+      "continent": "Africa",
+      "providers": {
+        "gdelt-doc": {
+          "status": "error",
+          "error": "HTTP Error 429: Too Many Requests",
+          "results": 0
+        }
+      },
+      "results": 0
+    },
+    "ML": {
+      "country": "Mali",
+      "continent": "Africa",
+      "providers": {
+        "gdelt-doc": {
+          "status": "error",
+          "error": "HTTP Error 429: Too Many Requests",
+          "results": 0
+        }
+      },
+      "results": 0
+    },
+    "MR": {
+      "country": "Mauritania",
+      "continent": "Africa",
+      "providers": {
+        "gdelt-doc": {
+          "status": "ok",
+          "results": 0
+        }
+      },
+      "results": 0
+    },
+    "MU": {
+      "country": "Mauritius",
+      "continent": "Africa",
+      "providers": {
+        "gdelt-doc": {
+          "status": "error",
+          "error": "HTTP Error 429: Too Many Requests",
+          "results": 0
+        }
+      },
+      "results": 0
+    },
+    "YT": {
+      "country": "Mayotte",
+      "continent": "Africa",
+      "providers": {
+        "gdelt-doc": {
+          "status": "error",
+          "error": "HTTP Error 429: Too Many Requests",
+          "results": 0
+        }
+      },
+      "results": 0
+    },
+    "NA": {
+      "country": "Namibia",
+      "continent": "Africa",
+      "providers": {
+        "gdelt-doc": {
+          "status": "error",
+          "error": "HTTP Error 429: Too Many Requests",
+          "results": 0
+        }
+      },
+      "results": 0
+    },
+    "MA": {
+      "country": "Morocco",
+      "continent": "Africa",
+      "providers": {
+        "gdelt-doc": {
+          "status": "ok",
+          "results": 66
+        }
+      },
+      "results": 66
+    },
+    "MZ": {
+      "country": "Mozambique",
+      "continent": "Africa",
+      "providers": {
+        "gdelt-doc": {
+          "status": "error",
+          "error": "HTTP Error 429: Too Many Requests",
+          "results": 0
+        }
+      },
+      "results": 0
+    },
+    "NG": {
+      "country": "Nigeria",
+      "continent": "Africa",
+      "providers": {
+        "gdelt-doc": {
+          "status": "ok",
+          "results": 8
+        }
+      },
+      "results": 8
+    },
+    "NE": {
+      "country": "Niger",
+      "continent": "Africa",
+      "providers": {
+        "gdelt-doc": {
+          "status": "ok",
+          "results": 1
+        }
+      },
+      "results": 1
+    },
+    "SH": {
+      "country": "Saint Helena, Ascension and Tristan da Cunha",
+      "continent": "Africa",
+      "providers": {
+        "gdelt-doc": {
+          "status": "error",
+          "error": "HTTP Error 429: Too Many Requests",
+          "results": 0
+        }
+      },
+      "results": 0
+    },
+    "RW": {
+      "country": "Rwanda",
+      "continent": "Africa",
+      "providers": {
+        "gdelt-doc": {
+          "status": "error",
+          "error": "HTTP Error 429: Too Many Requests",
+          "results": 0
+        }
+      },
+      "results": 0
+    },
+    "RE": {
+      "country": "Réunion",
+      "continent": "Africa",
+      "providers": {
+        "gdelt-doc": {
+          "status": "error",
+          "error": "HTTP Error 429: Too Many Requests",
+          "results": 0
+        }
+      },
+      "results": 0
+    },
+    "SN": {
+      "country": "Senegal",
+      "continent": "Africa",
+      "providers": {
+        "gdelt-doc": {
+          "status": "error",
+          "error": "HTTP Error 429: Too Many Requests",
+          "results": 0
+        }
+      },
+      "results": 0
+    },
+    "SC": {
+      "country": "Seychelles",
+      "continent": "Africa",
+      "providers": {
+        "gdelt-doc": {
+          "status": "error",
+          "error": "HTTP Error 429: Too Many Requests",
+          "results": 0
+        }
+      },
+      "results": 0
+    },
+    "SL": {
+      "country": "Sierra Leone",
+      "continent": "Africa",
+      "providers": {
+        "gdelt-doc": {
+          "status": "error",
+          "error": "HTTP Error 429: Too Many Requests",
+          "results": 0
+        }
+      },
+      "results": 0
+    },
+    "SO": {
+      "country": "Somalia",
+      "continent": "Africa",
+      "providers": {
+        "gdelt-doc": {
+          "status": "error",
+          "error": "HTTP Error 429: Too Many Requests",
+          "results": 0
+        }
+      },
+      "results": 0
+    },
+    "ZA": {
+      "country": "South Africa",
+      "continent": "Africa",
+      "providers": {
+        "gdelt-doc": {
+          "status": "error",
+          "error": "HTTP Error 429: Too Many Requests",
+          "results": 0
+        }
+      },
+      "results": 0
+    },
+    "SS": {
+      "country": "South Sudan",
+      "continent": "Africa",
+      "providers": {
+        "gdelt-doc": {
+          "status": "error",
+          "error": "HTTP Error 429: Too Many Requests",
+          "results": 0
+        }
+      },
+      "results": 0
+    },
+    "SD": {
+      "country": "Sudan",
+      "continent": "Africa",
+      "providers": {
+        "gdelt-doc": {
+          "status": "ok",
+          "results": 10
+        }
+      },
+      "results": 10
+    },
+    "ST": {
+      "country": "São Tomé and Príncipe",
+      "continent": "Africa",
+      "providers": {
+        "gdelt-doc": {
+          "status": "ok",
+          "results": 0
+        }
+      },
+      "results": 0
+    },
+    "TG": {
+      "country": "Togo",
+      "continent": "Africa",
+      "providers": {
+        "gdelt-doc": {
+          "status": "error",
+          "error": "Expecting value: line 1 column 1 (char 0)",
+          "results": 0
+        }
+      },
+      "results": 0
+    },
+    "TZ": {
+      "country": "Tanzania",
+      "continent": "Africa",
+      "providers": {
+        "gdelt-doc": {
+          "status": "error",
+          "error": "HTTP Error 429: Too Many Requests",
+          "results": 0
+        }
+      },
+      "results": 0
+    },
+    "UG": {
+      "country": "Uganda",
+      "continent": "Africa",
+      "providers": {
+        "gdelt-doc": {
+          "status": "error",
+          "error": "HTTP Error 429: Too Many Requests",
+          "results": 0
+        }
+      },
+      "results": 0
+    },
+    "TN": {
+      "country": "Tunisia",
+      "continent": "Africa",
+      "providers": {
+        "gdelt-doc": {
+          "status": "error",
+          "error": "HTTP Error 429: Too Many Requests",
+          "results": 0
+        }
+      },
+      "results": 0
+    },
+    "ZM": {
+      "country": "Zambia",
+      "continent": "Africa",
+      "providers": {
+        "gdelt-doc": {
+          "status": "ok",
+          "results": 4
+        }
+      },
+      "results": 4
+    },
+    "EH": {
+      "country": "Western Sahara",
+      "continent": "Africa",
+      "providers": {
+        "gdelt-doc": {
+          "status": "ok",
+          "results": 58
+        }
+      },
+      "results": 58
+    },
+    "ZW": {
+      "country": "Zimbabwe",
+      "continent": "Africa",
+      "providers": {
+        "gdelt-doc": {
+          "status": "error",
+          "error": "HTTP Error 429: Too Many Requests",
+          "results": 0
+        }
+      },
+      "results": 0
+    },
+    "AF": {
+      "country": "Afghanistan",
+      "continent": "Asia",
+      "providers": {
+        "gdelt-doc": {
+          "status": "error",
+          "error": "HTTP Error 429: Too Many Requests",
+          "results": 0
+        }
+      },
+      "results": 0
+    },
+    "AM": {
+      "country": "Armenia",
+      "continent": "Asia",
+      "providers": {
+        "gdelt-doc": {
+          "status": "error",
+          "error": "HTTP Error 429: Too Many Requests",
+          "results": 0
+        }
+      },
+      "results": 0
+    },
+    "AZ": {
+      "country": "Azerbaijan",
+      "continent": "Asia",
+      "providers": {
+        "gdelt-doc": {
+          "status": "error",
+          "error": "HTTP Error 429: Too Many Requests",
+          "results": 0
+        }
+      },
+      "results": 0
+    },
+    "BH": {
+      "country": "Bahrain",
+      "continent": "Asia",
+      "providers": {
+        "gdelt-doc": {
+          "status": "error",
+          "error": "HTTP Error 429: Too Many Requests",
+          "results": 0
+        }
+      },
+      "results": 0
+    },
+    "BD": {
+      "country": "Bangladesh",
+      "continent": "Asia",
+      "providers": {
+        "gdelt-doc": {
+          "status": "error",
+          "error": "HTTP Error 429: Too Many Requests",
+          "results": 0
+        }
+      },
+      "results": 0
+    },
+    "BT": {
+      "country": "Bhutan",
+      "continent": "Asia",
+      "providers": {
+        "gdelt-doc": {
+          "status": "ok",
+          "results": 2
+        }
+      },
+      "results": 2
+    },
+    "CN": {
+      "country": "China",
+      "continent": "Asia",
+      "providers": {
+        "gdelt-doc": {
+          "status": "ok",
+          "results": 254
+        }
+      },
+      "results": 254
+    },
+    "KH": {
+      "country": "Cambodia",
+      "continent": "Asia",
+      "providers": {
+        "gdelt-doc": {
+          "status": "ok",
+          "results": 5
+        }
+      },
+      "results": 5
+    },
+    "BN": {
+      "country": "Brunei",
+      "continent": "Asia",
+      "providers": {
+        "gdelt-doc": {
+          "status": "ok",
+          "results": 1
+        }
+      },
+      "results": 1
+    },
+    "GE": {
+      "country": "Georgia",
+      "continent": "Asia",
+      "providers": {
+        "gdelt-doc": {
+          "status": "ok",
+          "results": 79
+        }
+      },
+      "results": 79
+    },
+    "HK": {
+      "country": "Hong Kong",
+      "continent": "Asia",
+      "providers": {
+        "gdelt-doc": {
+          "status": "ok",
+          "results": 23
+        }
+      },
+      "results": 23
+    },
+    "IN": {
+      "country": "India",
+      "continent": "Asia",
+      "providers": {
+        "gdelt-doc": {
+          "status": "ok",
+          "results": 96
+        }
+      },
+      "results": 96
+    },
+    "ID": {
+      "country": "Indonesia",
+      "continent": "Asia",
+      "providers": {
+        "gdelt-doc": {
+          "status": "error",
+          "error": "HTTP Error 429: Too Many Requests",
+          "results": 0
+        }
+      },
+      "results": 0
+    },
+    "IQ": {
+      "country": "Iraq",
+      "continent": "Asia",
+      "providers": {
+        "gdelt-doc": {
+          "status": "error",
+          "error": "Expecting value: line 1 column 1 (char 0)",
+          "results": 0
+        }
+      },
+      "results": 0
+    },
+    "IR": {
+      "country": "Iran",
+      "continent": "Asia",
+      "providers": {
+        "gdelt-doc": {
+          "status": "error",
+          "error": "HTTP Error 429: Too Many Requests",
+          "results": 0
+        }
+      },
+      "results": 0
+    },
+    "IL": {
+      "country": "Israel",
+      "continent": "Asia",
+      "providers": {
+        "gdelt-doc": {
+          "status": "ok",
+          "results": 155
+        }
+      },
+      "results": 155
+    },
+    "JP": {
+      "country": "Japan",
+      "continent": "Asia",
+      "providers": {
+        "gdelt-doc": {
+          "status": "error",
+          "error": "HTTP Error 429: Too Many Requests",
+          "results": 0
+        }
+      },
+      "results": 0
+    },
+    "KZ": {
+      "country": "Kazakhstan",
+      "continent": "Asia",
+      "providers": {
+        "gdelt-doc": {
+          "status": "ok",
+          "results": 29
+        }
+      },
+      "results": 29
+    },
+    "JO": {
+      "country": "Jordan",
+      "continent": "Asia",
+      "providers": {
+        "gdelt-doc": {
+          "status": "error",
+          "error": "HTTP Error 429: Too Many Requests",
+          "results": 0
+        }
+      },
+      "results": 0
+    },
+    "KW": {
+      "country": "Kuwait",
+      "continent": "Asia",
+      "providers": {
+        "gdelt-doc": {
+          "status": "ok",
+          "results": 2
+        }
+      },
+      "results": 2
+    },
+    "KG": {
+      "country": "Kyrgyzstan",
+      "continent": "Asia",
+      "providers": {
+        "gdelt-doc": {
+          "status": "ok",
+          "results": 5
+        }
+      },
+      "results": 5
+    },
+    "LA": {
+      "country": "Laos",
+      "continent": "Asia",
+      "providers": {
+        "gdelt-doc": {
+          "status": "error",
+          "error": "HTTP Error 429: Too Many Requests",
+          "results": 0
+        }
+      },
+      "results": 0
+    },
+    "LB": {
+      "country": "Lebanon",
+      "continent": "Asia",
+      "providers": {
+        "gdelt-doc": {
+          "status": "error",
+          "error": "HTTP Error 429: Too Many Requests",
+          "results": 0
+        }
+      },
+      "results": 0
+    },
+    "MY": {
+      "country": "Malaysia",
+      "continent": "Asia",
+      "providers": {
+        "gdelt-doc": {
+          "status": "error",
+          "error": "HTTP Error 429: Too Many Requests",
+          "results": 0
+        }
+      },
+      "results": 0
+    },
+    "MO": {
+      "country": "Macau",
+      "continent": "Asia",
+      "providers": {
+        "gdelt-doc": {
+          "status": "error",
+          "error": "HTTP Error 429: Too Many Requests",
+          "results": 0
+        }
+      },
+      "results": 0
+    },
+    "MV": {
+      "country": "Maldives",
+      "continent": "Asia",
+      "providers": {
+        "gdelt-doc": {
+          "status": "ok",
+          "results": 0
+        }
+      },
+      "results": 0
+    },
+    "MN": {
+      "country": "Mongolia",
+      "continent": "Asia",
+      "providers": {
+        "gdelt-doc": {
+          "status": "error",
+          "error": "HTTP Error 429: Too Many Requests",
+          "results": 0
+        }
+      },
+      "results": 0
+    },
+    "NP": {
+      "country": "Nepal",
+      "continent": "Asia",
+      "providers": {
+        "gdelt-doc": {
+          "status": "ok",
+          "results": 27
+        }
+      },
+      "results": 27
+    },
+    "KP": {
+      "country": "North Korea",
+      "continent": "Asia",
+      "providers": {
+        "gdelt-doc": {
+          "status": "ok",
+          "results": 55
+        }
+      },
+      "results": 55
+    },
+    "OM": {
+      "country": "Oman",
+      "continent": "Asia",
+      "providers": {
+        "gdelt-doc": {
+          "status": "error",
+          "error": "HTTP Error 429: Too Many Requests",
+          "results": 0
+        }
+      },
+      "results": 0
+    },
+    "MM": {
+      "country": "Myanmar",
+      "continent": "Asia",
+      "providers": {
+        "gdelt-doc": {
+          "status": "ok",
+          "results": 9
+        }
+      },
+      "results": 9
+    },
+    "PS": {
+      "country": "Palestine",
+      "continent": "Asia",
+      "providers": {
+        "gdelt-doc": {
+          "status": "error",
+          "error": "HTTP Error 429: Too Many Requests",
+          "results": 0
+        }
+      },
+      "results": 0
+    },
+    "PK": {
+      "country": "Pakistan",
+      "continent": "Asia",
+      "providers": {
+        "gdelt-doc": {
+          "status": "ok",
+          "results": 24
+        }
+      },
+      "results": 24
+    },
+    "PH": {
+      "country": "Philippines",
+      "continent": "Asia",
+      "providers": {
+        "gdelt-doc": {
+          "status": "ok",
+          "results": 6
+        }
+      },
+      "results": 6
+    },
+    "QA": {
+      "country": "Qatar",
+      "continent": "Asia",
+      "providers": {
+        "gdelt-doc": {
+          "status": "ok",
+          "results": 8
+        }
+      },
+      "results": 8
+    },
+    "SA": {
+      "country": "Saudi Arabia",
+      "continent": "Asia",
+      "providers": {
+        "gdelt-doc": {
+          "status": "ok",
+          "results": 8
+        }
+      },
+      "results": 8
+    },
+    "SG": {
+      "country": "Singapore",
+      "continent": "Asia",
+      "providers": {
+        "gdelt-doc": {
+          "status": "ok",
+          "results": 22
+        }
+      },
+      "results": 22
+    },
+    "KR": {
+      "country": "South Korea",
+      "continent": "Asia",
+      "providers": {
+        "gdelt-doc": {
+          "status": "error",
+          "error": "HTTP Error 429: Too Many Requests",
+          "results": 0
+        }
+      },
+      "results": 0
+    },
+    "LK": {
+      "country": "Sri Lanka",
+      "continent": "Asia",
+      "providers": {
+        "gdelt-doc": {
+          "status": "error",
+          "error": "HTTP Error 429: Too Many Requests",
+          "results": 0
+        }
+      },
+      "results": 0
+    },
+    "SY": {
+      "country": "Syria",
+      "continent": "Asia",
+      "providers": {
+        "gdelt-doc": {
+          "status": "ok",
+          "results": 2
+        }
+      },
+      "results": 2
+    },
+    "TW": {
+      "country": "Taiwan",
+      "continent": "Asia",
+      "providers": {
+        "gdelt-doc": {
+          "status": "ok",
+          "results": 128
+        }
+      },
+      "results": 128
+    },
+    "TJ": {
+      "country": "Tajikistan",
+      "continent": "Asia",
+      "providers": {
+        "gdelt-doc": {
+          "status": "ok",
+          "results": 2
+        }
+      },
+      "results": 2
+    },
+    "TH": {
+      "country": "Thailand",
+      "continent": "Asia",
+      "providers": {
+        "gdelt-doc": {
+          "status": "error",
+          "error": "HTTP Error 429: Too Many Requests",
+          "results": 0
+        }
+      },
+      "results": 0
+    },
+    "TM": {
+      "country": "Turkmenistan",
+      "continent": "Asia",
+      "providers": {
+        "gdelt-doc": {
+          "status": "error",
+          "error": "HTTP Error 429: Too Many Requests",
+          "results": 0
+        }
+      },
+      "results": 0
+    },
+    "TL": {
+      "country": "Timor-Leste",
+      "continent": "Asia",
+      "providers": {
+        "gdelt-doc": {
+          "status": "error",
+          "error": "HTTP Error 429: Too Many Requests",
+          "results": 0
+        }
+      },
+      "results": 0
+    },
+    "TR": {
+      "country": "Türkiye",
+      "continent": "Asia",
+      "providers": {
+        "gdelt-doc": {
+          "status": "error",
+          "error": "HTTP Error 429: Too Many Requests",
+          "results": 0
+        }
+      },
+      "results": 0
+    },
+    "AE": {
+      "country": "United Arab Emirates",
+      "continent": "Asia",
+      "providers": {
+        "gdelt-doc": {
+          "status": "error",
+          "error": "HTTP Error 429: Too Many Requests",
+          "results": 0
+        }
+      },
+      "results": 0
+    },
+    "UZ": {
+      "country": "Uzbekistan",
+      "continent": "Asia",
+      "providers": {
+        "gdelt-doc": {
+          "status": "error",
+          "error": "HTTP Error 429: Too Many Requests",
+          "results": 0
+        }
+      },
+      "results": 0
+    },
+    "YE": {
+      "country": "Yemen",
+      "continent": "Asia",
+      "providers": {
+        "gdelt-doc": {
+          "status": "ok",
+          "results": 8
+        }
+      },
+      "results": 8
+    },
+    "VN": {
+      "country": "Vietnam",
+      "continent": "Asia",
+      "providers": {
+        "gdelt-doc": {
+          "status": "error",
+          "error": "HTTP Error 429: Too Many Requests",
+          "results": 0
+        }
+      },
+      "results": 0
+    },
+    "AL": {
+      "country": "Albania",
+      "continent": "Europe",
+      "providers": {
+        "gdelt-doc": {
+          "status": "error",
+          "error": "HTTP Error 429: Too Many Requests",
+          "results": 0
+        }
+      },
+      "results": 0
+    },
+    "AD": {
+      "country": "Andorra",
+      "continent": "Europe",
+      "providers": {
+        "gdelt-doc": {
+          "status": "ok",
+          "results": 0
+        }
+      },
+      "results": 0
+    },
+    "BE": {
+      "country": "Belgium",
+      "continent": "Europe",
+      "providers": {
+        "gdelt-doc": {
+          "status": "error",
+          "error": "HTTP Error 429: Too Many Requests",
+          "results": 0
+        }
+      },
+      "results": 0
+    },
+    "AT": {
+      "country": "Austria",
+      "continent": "Europe",
+      "providers": {
+        "gdelt-doc": {
+          "status": "ok",
+          "results": 19
+        }
+      },
+      "results": 19
+    },
+    "BY": {
+      "country": "Belarus",
+      "continent": "Europe",
+      "providers": {
+        "gdelt-doc": {
+          "status": "ok",
+          "results": 25
+        }
+      },
+      "results": 25
+    },
+    "BG": {
+      "country": "Bulgaria",
+      "continent": "Europe",
+      "providers": {
+        "gdelt-doc": {
+          "status": "error",
+          "error": "HTTP Error 429: Too Many Requests",
+          "results": 0
+        }
+      },
+      "results": 0
+    },
+    "HR": {
+      "country": "Croatia",
+      "continent": "Europe",
+      "providers": {
+        "gdelt-doc": {
+          "status": "ok",
+          "results": 2
+        }
+      },
+      "results": 2
+    },
+    "BA": {
+      "country": "Bosnia and Herzegovina",
+      "continent": "Europe",
+      "providers": {
+        "gdelt-doc": {
+          "status": "error",
+          "error": "HTTP Error 429: Too Many Requests",
+          "results": 0
+        }
+      },
+      "results": 0
+    },
+    "CZ": {
+      "country": "Czechia",
+      "continent": "Europe",
+      "providers": {
+        "gdelt-doc": {
+          "status": "ok",
+          "results": 6
+        }
+      },
+      "results": 6
+    },
+    "CY": {
+      "country": "Cyprus",
+      "continent": "Europe",
+      "providers": {
+        "gdelt-doc": {
+          "status": "error",
+          "error": "HTTP Error 429: Too Many Requests",
+          "results": 0
+        }
+      },
+      "results": 0
+    },
+    "EE": {
+      "country": "Estonia",
+      "continent": "Europe",
+      "providers": {
+        "gdelt-doc": {
+          "status": "ok",
+          "results": 7
+        }
+      },
+      "results": 7
+    },
+    "DK": {
+      "country": "Denmark",
+      "continent": "Europe",
+      "providers": {
+        "gdelt-doc": {
+          "status": "error",
+          "error": "HTTP Error 429: Too Many Requests",
+          "results": 0
+        }
+      },
+      "results": 0
+    },
+    "FO": {
+      "country": "Faroe Islands",
+      "continent": "Europe",
+      "providers": {
+        "gdelt-doc": {
+          "status": "ok",
+          "results": 0
+        }
+      },
+      "results": 0
+    },
+    "FI": {
+      "country": "Finland",
+      "continent": "Europe",
+      "providers": {
+        "gdelt-doc": {
+          "status": "error",
+          "error": "HTTP Error 429: Too Many Requests",
+          "results": 0
+        }
+      },
+      "results": 0
+    },
+    "DE": {
+      "country": "Germany",
+      "continent": "Europe",
+      "providers": {
+        "gdelt-doc": {
+          "status": "ok",
+          "results": 139
+        }
+      },
+      "results": 139
+    },
+    "FR": {
+      "country": "France",
+      "continent": "Europe",
+      "providers": {
+        "gdelt-doc": {
+          "status": "error",
+          "error": "HTTP Error 429: Too Many Requests",
+          "results": 0
+        }
+      },
+      "results": 0
+    },
+    "GI": {
+      "country": "Gibraltar",
+      "continent": "Europe",
+      "providers": {
+        "gdelt-doc": {
+          "status": "error",
+          "error": "HTTP Error 429: Too Many Requests",
+          "results": 0
+        }
+      },
+      "results": 0
+    },
+    "GR": {
+      "country": "Greece",
+      "continent": "Europe",
+      "providers": {
+        "gdelt-doc": {
+          "status": "error",
+          "error": "HTTP Error 429: Too Many Requests",
+          "results": 0
+        }
+      },
+      "results": 0
+    },
+    "HU": {
+      "country": "Hungary",
+      "continent": "Europe",
+      "providers": {
+        "gdelt-doc": {
+          "status": "error",
+          "error": "HTTP Error 429: Too Many Requests",
+          "results": 0
+        }
+      },
+      "results": 0
+    },
+    "GG": {
+      "country": "Guernsey",
+      "continent": "Europe",
+      "providers": {
+        "gdelt-doc": {
+          "status": "ok",
+          "results": 0
+        }
+      },
+      "results": 0
+    },
+    "IS": {
+      "country": "Iceland",
+      "continent": "Europe",
+      "providers": {
+        "gdelt-doc": {
+          "status": "error",
+          "error": "HTTP Error 429: Too Many Requests",
+          "results": 0
+        }
+      },
+      "results": 0
+    },
+    "IE": {
+      "country": "Ireland",
+      "continent": "Europe",
+      "providers": {
+        "gdelt-doc": {
+          "status": "ok",
+          "results": 6
+        }
+      },
+      "results": 6
+    },
+    "IM": {
+      "country": "Isle of Man",
+      "continent": "Europe",
+      "providers": {
+        "gdelt-doc": {
+          "status": "error",
+          "error": "HTTP Error 429: Too Many Requests",
+          "results": 0
+        }
+      },
+      "results": 0
+    },
+    "JE": {
+      "country": "Jersey",
+      "continent": "Europe",
+      "providers": {
+        "gdelt-doc": {
+          "status": "error",
+          "error": "HTTP Error 429: Too Many Requests",
+          "results": 0
+        }
+      },
+      "results": 0
+    },
+    "IT": {
+      "country": "Italy",
+      "continent": "Europe",
+      "providers": {
+        "gdelt-doc": {
+          "status": "error",
+          "error": "HTTP Error 429: Too Many Requests",
+          "results": 0
+        }
+      },
+      "results": 0
+    },
+    "XK": {
+      "country": "Kosovo",
+      "continent": "Europe",
+      "providers": {
+        "gdelt-doc": {
+          "status": "ok",
+          "results": 1
+        }
+      },
+      "results": 1
+    },
+    "LV": {
+      "country": "Latvia",
+      "continent": "Europe",
+      "providers": {
+        "gdelt-doc": {
+          "status": "error",
+          "error": "HTTP Error 429: Too Many Requests",
+          "results": 0
+        }
+      },
+      "results": 0
+    },
+    "LI": {
+      "country": "Liechtenstein",
+      "continent": "Europe",
+      "providers": {
+        "gdelt-doc": {
+          "status": "error",
+          "error": "HTTP Error 429: Too Many Requests",
+          "results": 0
+        }
+      },
+      "results": 0
+    },
+    "LT": {
+      "country": "Lithuania",
+      "continent": "Europe",
+      "providers": {
+        "gdelt-doc": {
+          "status": "ok",
+          "results": 15
+        }
+      },
+      "results": 15
+    },
+    "MT": {
+      "country": "Malta",
+      "continent": "Europe",
+      "providers": {
+        "gdelt-doc": {
+          "status": "ok",
+          "results": 0
+        }
+      },
+      "results": 0
+    },
+    "LU": {
+      "country": "Luxembourg",
+      "continent": "Europe",
+      "providers": {
+        "gdelt-doc": {
+          "status": "error",
+          "error": "HTTP Error 429: Too Many Requests",
+          "results": 0
+        }
+      },
+      "results": 0
+    },
+    "MC": {
+      "country": "Monaco",
+      "continent": "Europe",
+      "providers": {
+        "gdelt-doc": {
+          "status": "error",
+          "error": "HTTP Error 429: Too Many Requests",
+          "results": 0
+        }
+      },
+      "results": 0
+    },
+    "ME": {
+      "country": "Montenegro",
+      "continent": "Europe",
+      "providers": {
+        "gdelt-doc": {
+          "status": "error",
+          "error": "HTTP Error 429: Too Many Requests",
+          "results": 0
+        }
+      },
+      "results": 0
+    },
+    "MD": {
+      "country": "Moldova",
+      "continent": "Europe",
+      "providers": {
+        "gdelt-doc": {
+          "status": "error",
+          "error": "HTTP Error 429: Too Many Requests",
+          "results": 0
+        }
+      },
+      "results": 0
+    },
+    "NL": {
+      "country": "Netherlands",
+      "continent": "Europe",
+      "providers": {
+        "gdelt-doc": {
+          "status": "ok",
+          "results": 27
+        }
+      },
+      "results": 27
+    },
+    "NO": {
+      "country": "Norway",
+      "continent": "Europe",
+      "providers": {
+        "gdelt-doc": {
+          "status": "ok",
+          "results": 9
+        }
+      },
+      "results": 9
+    },
+    "MK": {
+      "country": "North Macedonia",
+      "continent": "Europe",
+      "providers": {
+        "gdelt-doc": {
+          "status": "error",
+          "error": "HTTP Error 429: Too Many Requests",
+          "results": 0
+        }
+      },
+      "results": 0
+    },
+    "PL": {
+      "country": "Poland",
+      "continent": "Europe",
+      "providers": {
+        "gdelt-doc": {
+          "status": "error",
+          "error": "HTTP Error 429: Too Many Requests",
+          "results": 0
+        }
+      },
+      "results": 0
+    },
+    "RO": {
+      "country": "Romania",
+      "continent": "Europe",
+      "providers": {
+        "gdelt-doc": {
+          "status": "error",
+          "error": "HTTP Error 429: Too Many Requests",
+          "results": 0
+        }
+      },
+      "results": 0
+    },
+    "RU": {
+      "country": "Russia",
+      "continent": "Europe",
+      "providers": {
+        "gdelt-doc": {
+          "status": "error",
+          "error": "HTTP Error 429: Too Many Requests",
+          "results": 0
+        }
+      },
+      "results": 0
+    },
+    "PT": {
+      "country": "Portugal",
+      "continent": "Europe",
+      "providers": {
+        "gdelt-doc": {
+          "status": "error",
+          "error": "HTTP Error 429: Too Many Requests",
+          "results": 0
+        }
+      },
+      "results": 0
+    },
+    "SM": {
+      "country": "San Marino",
+      "continent": "Europe",
+      "providers": {
+        "gdelt-doc": {
+          "status": "ok",
+          "results": 0
+        }
+      },
+      "results": 0
+    },
+    "SK": {
+      "country": "Slovakia",
+      "continent": "Europe",
+      "providers": {
+        "gdelt-doc": {
+          "status": "ok",
+          "results": 10
+        }
+      },
+      "results": 10
+    },
+    "RS": {
+      "country": "Serbia",
+      "continent": "Europe",
+      "providers": {
+        "gdelt-doc": {
+          "status": "error",
+          "error": "HTTP Error 429: Too Many Requests",
+          "results": 0
+        }
+      },
+      "results": 0
+    },
+    "SI": {
+      "country": "Slovenia",
+      "continent": "Europe",
+      "providers": {
+        "gdelt-doc": {
+          "status": "error",
+          "error": "HTTP Error 429: Too Many Requests",
+          "results": 0
+        }
+      },
+      "results": 0
+    },
+    "ES": {
+      "country": "Spain",
+      "continent": "Europe",
+      "providers": {
+        "gdelt-doc": {
+          "status": "error",
+          "error": "HTTP Error 429: Too Many Requests",
+          "results": 0
+        }
+      },
+      "results": 0
+    },
+    "SE": {
+      "country": "Sweden",
+      "continent": "Europe",
+      "providers": {
+        "gdelt-doc": {
+          "status": "error",
+          "error": "HTTP Error 429: Too Many Requests",
+          "results": 0
+        }
+      },
+      "results": 0
+    },
+    "CH": {
+      "country": "Switzerland",
+      "continent": "Europe",
+      "providers": {
+        "gdelt-doc": {
+          "status": "ok",
+          "results": 10
+        }
+      },
+      "results": 10
+    },
+    "SJ": {
+      "country": "Svalbard and Jan Mayen",
+      "continent": "Europe",
+      "providers": {
+        "gdelt-doc": {
+          "status": "ok",
+          "results": 0
+        }
+      },
+      "results": 0
+    },
+    "UA": {
+      "country": "Ukraine",
+      "continent": "Europe",
+      "providers": {
+        "gdelt-doc": {
+          "status": "error",
+          "error": "HTTP Error 429: Too Many Requests",
+          "results": 0
+        }
+      },
+      "results": 0
+    },
+    "VA": {
+      "country": "Vatican City",
+      "continent": "Europe",
+      "providers": {
+        "gdelt-doc": {
+          "status": "error",
+          "error": "HTTP Error 429: Too Many Requests",
+          "results": 0
+        }
+      },
+      "results": 0
+    },
+    "GB": {
+      "country": "United Kingdom",
+      "continent": "Europe",
+      "providers": {
+        "gdelt-doc": {
+          "status": "ok",
+          "results": 263
+        }
+      },
+      "results": 263
+    },
+    "AX": {
+      "country": "Åland Islands",
+      "continent": "Europe",
+      "providers": {
+        "gdelt-doc": {
+          "status": "error",
+          "error": "HTTP Error 429: Too Many Requests",
+          "results": 0
+        }
+      },
+      "results": 0
+    },
+    "AG": {
+      "country": "Antigua and Barbuda",
+      "continent": "North America",
+      "providers": {
+        "gdelt-doc": {
+          "status": "error",
+          "error": "HTTP Error 429: Too Many Requests",
+          "results": 0
+        }
+      },
+      "results": 0
+    },
+    "AI": {
+      "country": "Anguilla",
+      "continent": "North America",
+      "providers": {
+        "gdelt-doc": {
+          "status": "ok",
+          "results": 0
+        }
+      },
+      "results": 0
+    },
+    "AW": {
+      "country": "Aruba",
+      "continent": "North America",
+      "providers": {
+        "gdelt-doc": {
+          "status": "error",
+          "error": "HTTP Error 429: Too Many Requests",
+          "results": 0
+        }
+      },
+      "results": 0
+    },
+    "BS": {
+      "country": "Bahamas",
+      "continent": "North America",
+      "providers": {
+        "gdelt-doc": {
+          "status": "error",
+          "error": "HTTP Error 429: Too Many Requests",
+          "results": 0
+        }
+      },
+      "results": 0
+    },
+    "BB": {
+      "country": "Barbados",
+      "continent": "North America",
+      "providers": {
+        "gdelt-doc": {
+          "status": "error",
+          "error": "HTTP Error 429: Too Many Requests",
+          "results": 0
+        }
+      },
+      "results": 0
+    },
+    "BZ": {
+      "country": "Belize",
+      "continent": "North America",
+      "providers": {
+        "gdelt-doc": {
+          "status": "error",
+          "error": "HTTP Error 429: Too Many Requests",
+          "results": 0
+        }
+      },
+      "results": 0
+    },
+    "BM": {
+      "country": "Bermuda",
+      "continent": "North America",
+      "providers": {
+        "gdelt-doc": {
+          "status": "ok",
+          "results": 0
+        }
+      },
+      "results": 0
+    },
+    "VG": {
+      "country": "British Virgin Islands",
+      "continent": "North America",
+      "providers": {
+        "gdelt-doc": {
+          "status": "error",
+          "error": "HTTP Error 429: Too Many Requests",
+          "results": 0
+        }
+      },
+      "results": 0
+    },
+    "CA": {
+      "country": "Canada",
+      "continent": "North America",
+      "providers": {
+        "gdelt-doc": {
+          "status": "ok",
+          "results": 53
+        }
+      },
+      "results": 53
+    },
+    "KY": {
+      "country": "Cayman Islands",
+      "continent": "North America",
+      "providers": {
+        "gdelt-doc": {
+          "status": "error",
+          "error": "HTTP Error 429: Too Many Requests",
+          "results": 0
+        }
+      },
+      "results": 0
+    },
+    "BQ": {
+      "country": "Caribbean Netherlands",
+      "continent": "North America",
+      "providers": {
+        "gdelt-doc": {
+          "status": "ok",
+          "results": 0
+        }
+      },
+      "results": 0
+    },
+    "CU": {
+      "country": "Cuba",
+      "continent": "North America",
+      "providers": {
+        "gdelt-doc": {
+          "status": "error",
+          "error": "HTTP Error 429: Too Many Requests",
+          "results": 0
+        }
+      },
+      "results": 0
+    },
+    "CW": {
+      "country": "Curaçao",
+      "continent": "North America",
+      "providers": {
+        "gdelt-doc": {
+          "status": "error",
+          "error": "HTTP Error 429: Too Many Requests",
+          "results": 0
+        }
+      },
+      "results": 0
+    },
+    "CR": {
+      "country": "Costa Rica",
+      "continent": "North America",
+      "providers": {
+        "gdelt-doc": {
+          "status": "error",
+          "error": "HTTP Error 429: Too Many Requests",
+          "results": 0
+        }
+      },
+      "results": 0
+    },
+    "DM": {
+      "country": "Dominica",
+      "continent": "North America",
+      "providers": {
+        "gdelt-doc": {
+          "status": "ok",
+          "results": 2
+        }
+      },
+      "results": 2
+    },
+    "DO": {
+      "country": "Dominican Republic",
+      "continent": "North America",
+      "providers": {
+        "gdelt-doc": {
+          "status": "ok",
+          "results": 1
+        }
+      },
+      "results": 1
+    },
+    "SV": {
+      "country": "El Salvador",
+      "continent": "North America",
+      "providers": {
+        "gdelt-doc": {
+          "status": "error",
+          "error": "HTTP Error 429: Too Many Requests",
+          "results": 0
+        }
+      },
+      "results": 0
+    },
+    "GD": {
+      "country": "Grenada",
+      "continent": "North America",
+      "providers": {
+        "gdelt-doc": {
+          "status": "ok",
+          "results": 0
+        }
+      },
+      "results": 0
+    },
+    "GL": {
+      "country": "Greenland",
+      "continent": "North America",
+      "providers": {
+        "gdelt-doc": {
+          "status": "error",
+          "error": "HTTP Error 429: Too Many Requests",
+          "results": 0
+        }
+      },
+      "results": 0
+    },
+    "GT": {
+      "country": "Guatemala",
+      "continent": "North America",
+      "providers": {
+        "gdelt-doc": {
+          "status": "ok",
+          "results": 0
+        }
+      },
+      "results": 0
+    },
+    "GP": {
+      "country": "Guadeloupe",
+      "continent": "North America",
+      "providers": {
+        "gdelt-doc": {
+          "status": "error",
+          "error": "HTTP Error 429: Too Many Requests",
+          "results": 0
+        }
+      },
+      "results": 0
+    },
+    "HN": {
+      "country": "Honduras",
+      "continent": "North America",
+      "providers": {
+        "gdelt-doc": {
+          "status": "error",
+          "error": "HTTP Error 429: Too Many Requests",
+          "results": 0
+        }
+      },
+      "results": 0
+    },
+    "JM": {
+      "country": "Jamaica",
+      "continent": "North America",
+      "providers": {
+        "gdelt-doc": {
+          "status": "ok",
+          "results": 0
+        }
+      },
+      "results": 0
+    },
+    "HT": {
+      "country": "Haiti",
+      "continent": "North America",
+      "providers": {
+        "gdelt-doc": {
+          "status": "error",
+          "error": "HTTP Error 429: Too Many Requests",
+          "results": 0
+        }
+      },
+      "results": 0
+    },
+    "MQ": {
+      "country": "Martinique",
+      "continent": "North America",
+      "providers": {
+        "gdelt-doc": {
+          "status": "error",
+          "error": "HTTP Error 429: Too Many Requests",
+          "results": 0
+        }
+      },
+      "results": 0
+    },
+    "MX": {
+      "country": "Mexico",
+      "continent": "North America",
+      "providers": {
+        "gdelt-doc": {
+          "status": "error",
+          "error": "HTTP Error 429: Too Many Requests",
+          "results": 0
+        }
+      },
+      "results": 0
+    },
+    "MS": {
+      "country": "Montserrat",
+      "continent": "North America",
+      "providers": {
+        "gdelt-doc": {
+          "status": "ok",
+          "results": 0
+        }
+      },
+      "results": 0
+    },
+    "PA": {
+      "country": "Panama",
+      "continent": "North America",
+      "providers": {
+        "gdelt-doc": {
+          "status": "error",
+          "error": "HTTP Error 429: Too Many Requests",
+          "results": 0
+        }
+      },
+      "results": 0
+    },
+    "NI": {
+      "country": "Nicaragua",
+      "continent": "North America",
+      "providers": {
+        "gdelt-doc": {
+          "status": "ok",
+          "results": 1
+        }
+      },
+      "results": 1
+    },
+    "PR": {
+      "country": "Puerto Rico",
+      "continent": "North America",
+      "providers": {
+        "gdelt-doc": {
+          "status": "ok",
+          "results": 2
+        }
+      },
+      "results": 2
+    },
+    "BL": {
+      "country": "Saint Barthélemy",
+      "continent": "North America",
+      "providers": {
+        "gdelt-doc": {
+          "status": "error",
+          "error": "HTTP Error 429: Too Many Requests",
+          "results": 0
+        }
+      },
+      "results": 0
+    },
+    "KN": {
+      "country": "Saint Kitts and Nevis",
+      "continent": "North America",
+      "providers": {
+        "gdelt-doc": {
+          "status": "ok",
+          "results": 0
+        }
+      },
+      "results": 0
+    },
+    "LC": {
+      "country": "Saint Lucia",
+      "continent": "North America",
+      "providers": {
+        "gdelt-doc": {
+          "status": "error",
+          "error": "HTTP Error 429: Too Many Requests",
+          "results": 0
+        }
+      },
+      "results": 0
+    },
+    "MF": {
+      "country": "Saint Martin",
+      "continent": "North America",
+      "providers": {
+        "gdelt-doc": {
+          "status": "ok",
+          "results": 1
+        }
+      },
+      "results": 1
+    },
+    "PM": {
+      "country": "Saint Pierre and Miquelon",
+      "continent": "North America",
+      "providers": {
+        "gdelt-doc": {
+          "status": "ok",
+          "results": 0
+        }
+      },
+      "results": 0
+    },
+    "SX": {
+      "country": "Sint Maarten",
+      "continent": "North America",
+      "providers": {
+        "gdelt-doc": {
+          "status": "error",
+          "error": "HTTP Error 429: Too Many Requests",
+          "results": 0
+        }
+      },
+      "results": 0
+    },
+    "TT": {
+      "country": "Trinidad and Tobago",
+      "continent": "North America",
+      "providers": {
+        "gdelt-doc": {
+          "status": "error",
+          "error": "HTTP Error 429: Too Many Requests",
+          "results": 0
+        }
+      },
+      "results": 0
+    },
+    "VC": {
+      "country": "Saint Vincent and the Grenadines",
+      "continent": "North America",
+      "providers": {
+        "gdelt-doc": {
+          "status": "error",
+          "error": "HTTP Error 429: Too Many Requests",
+          "results": 0
+        }
+      },
+      "results": 0
+    },
+    "US": {
+      "country": "United States",
+      "continent": "North America",
+      "providers": {
+        "gdelt-doc": {
+          "status": "ok",
+          "results": 272
+        }
+      },
+      "results": 272
+    },
+    "TC": {
+      "country": "Turks and Caicos Islands",
+      "continent": "North America",
+      "providers": {
+        "gdelt-doc": {
+          "status": "error",
+          "error": "HTTP Error 429: Too Many Requests",
+          "results": 0
+        }
+      },
+      "results": 0
+    },
+    "UM": {
+      "country": "United States Minor Outlying Islands",
+      "continent": "North America",
+      "providers": {
+        "gdelt-doc": {
+          "status": "error",
+          "error": "HTTP Error 429: Too Many Requests",
+          "results": 0
+        }
+      },
+      "results": 0
+    },
+    "VI": {
+      "country": "United States Virgin Islands",
+      "continent": "North America",
+      "providers": {
+        "gdelt-doc": {
+          "status": "ok",
+          "results": 0
+        }
+      },
+      "results": 0
+    },
+    "AU": {
+      "country": "Australia",
+      "continent": "Oceania",
+      "providers": {
+        "gdelt-doc": {
+          "status": "error",
+          "error": "HTTP Error 429: Too Many Requests",
+          "results": 0
+        }
+      },
+      "results": 0
+    },
+    "AS": {
+      "country": "American Samoa",
+      "continent": "Oceania",
+      "providers": {
+        "gdelt-doc": {
+          "status": "error",
+          "error": "HTTP Error 429: Too Many Requests",
+          "results": 0
+        }
+      },
+      "results": 0
+    },
+    "CX": {
+      "country": "Christmas Island",
+      "continent": "Oceania",
+      "providers": {
+        "gdelt-doc": {
+          "status": "error",
+          "error": "HTTP Error 429: Too Many Requests",
+          "results": 0
+        }
+      },
+      "results": 0
+    },
+    "CC": {
+      "country": "Cocos (Keeling) Islands",
+      "continent": "Oceania",
+      "providers": {
+        "gdelt-doc": {
+          "status": "error",
+          "error": "HTTP Error 429: Too Many Requests",
+          "results": 0
+        }
+      },
+      "results": 0
+    },
+    "FJ": {
+      "country": "Fiji",
+      "continent": "Oceania",
+      "providers": {
+        "gdelt-doc": {
+          "status": "error",
+          "error": "Expecting value: line 1 column 1 (char 0)",
+          "results": 0
+        }
+      },
+      "results": 0
+    },
+    "CK": {
+      "country": "Cook Islands",
+      "continent": "Oceania",
+      "providers": {
+        "gdelt-doc": {
+          "status": "error",
+          "error": "HTTP Error 429: Too Many Requests",
+          "results": 0
+        }
+      },
+      "results": 0
+    },
+    "GU": {
+      "country": "Guam",
+      "continent": "Oceania",
+      "providers": {
+        "gdelt-doc": {
+          "status": "error",
+          "error": "Expecting value: line 1 column 1 (char 0)",
+          "results": 0
+        }
+      },
+      "results": 0
+    },
+    "PF": {
+      "country": "French Polynesia",
+      "continent": "Oceania",
+      "providers": {
+        "gdelt-doc": {
+          "status": "error",
+          "error": "HTTP Error 429: Too Many Requests",
+          "results": 0
+        }
+      },
+      "results": 0
+    },
+    "KI": {
+      "country": "Kiribati",
+      "continent": "Oceania",
+      "providers": {
+        "gdelt-doc": {
+          "status": "error",
+          "error": "HTTP Error 429: Too Many Requests",
+          "results": 0
+        }
+      },
+      "results": 0
+    },
+    "MH": {
+      "country": "Marshall Islands",
+      "continent": "Oceania",
+      "providers": {
+        "gdelt-doc": {
+          "status": "error",
+          "error": "HTTP Error 429: Too Many Requests",
+          "results": 0
+        }
+      },
+      "results": 0
+    },
+    "FM": {
+      "country": "Micronesia",
+      "continent": "Oceania",
+      "providers": {
+        "gdelt-doc": {
+          "status": "ok",
+          "results": 0
+        }
+      },
+      "results": 0
+    },
+    "NC": {
+      "country": "New Caledonia",
+      "continent": "Oceania",
+      "providers": {
+        "gdelt-doc": {
+          "status": "ok",
+          "results": 0
+        }
+      },
+      "results": 0
+    },
+    "NR": {
+      "country": "Nauru",
+      "continent": "Oceania",
+      "providers": {
+        "gdelt-doc": {
+          "status": "error",
+          "error": "HTTP Error 429: Too Many Requests",
+          "results": 0
+        }
+      },
+      "results": 0
+    },
+    "NU": {
+      "country": "Niue",
+      "continent": "Oceania",
+      "providers": {
+        "gdelt-doc": {
+          "status": "error",
+          "error": "Expecting value: line 1 column 1 (char 0)",
+          "results": 0
+        }
+      },
+      "results": 0
+    },
+    "NZ": {
+      "country": "New Zealand",
+      "continent": "Oceania",
+      "providers": {
+        "gdelt-doc": {
+          "status": "ok",
+          "results": 18
+        }
+      },
+      "results": 18
+    },
+    "MP": {
+      "country": "Northern Mariana Islands",
+      "continent": "Oceania",
+      "providers": {
+        "gdelt-doc": {
+          "status": "error",
+          "error": "HTTP Error 429: Too Many Requests",
+          "results": 0
+        }
+      },
+      "results": 0
+    },
+    "NF": {
+      "country": "Norfolk Island",
+      "continent": "Oceania",
+      "providers": {
+        "gdelt-doc": {
+          "status": "error",
+          "error": "HTTP Error 429: Too Many Requests",
+          "results": 0
+        }
+      },
+      "results": 0
+    },
+    "PW": {
+      "country": "Palau",
+      "continent": "Oceania",
+      "providers": {
+        "gdelt-doc": {
+          "status": "error",
+          "error": "HTTP Error 429: Too Many Requests",
+          "results": 0
+        }
+      },
+      "results": 0
+    },
+    "PG": {
+      "country": "Papua New Guinea",
+      "continent": "Oceania",
+      "providers": {
+        "gdelt-doc": {
+          "status": "error",
+          "error": "HTTP Error 429: Too Many Requests",
+          "results": 0
+        }
+      },
+      "results": 0
+    },
+    "SB": {
+      "country": "Solomon Islands",
+      "continent": "Oceania",
+      "providers": {
+        "gdelt-doc": {
+          "status": "ok",
+          "results": 0
+        }
+      },
+      "results": 0
+    },
+    "PN": {
+      "country": "Pitcairn Islands",
+      "continent": "Oceania",
+      "providers": {
+        "gdelt-doc": {
+          "status": "ok",
+          "results": 0
+        }
+      },
+      "results": 0
+    },
+    "WS": {
+      "country": "Samoa",
+      "continent": "Oceania",
+      "providers": {
+        "gdelt-doc": {
+          "status": "error",
+          "error": "HTTP Error 429: Too Many Requests",
+          "results": 0
+        }
+      },
+      "results": 0
+    },
+    "TO": {
+      "country": "Tonga",
+      "continent": "Oceania",
+      "providers": {
+        "gdelt-doc": {
+          "status": "error",
+          "error": "HTTP Error 429: Too Many Requests",
+          "results": 0
+        }
+      },
+      "results": 0
+    },
+    "TK": {
+      "country": "Tokelau",
+      "continent": "Oceania",
+      "providers": {
+        "gdelt-doc": {
+          "status": "ok",
+          "results": 0
+        }
+      },
+      "results": 0
+    },
+    "TV": {
+      "country": "Tuvalu",
+      "continent": "Oceania",
+      "providers": {
+        "gdelt-doc": {
+          "status": "ok",
+          "results": 0
+        }
+      },
+      "results": 0
+    },
+    "WF": {
+      "country": "Wallis and Futuna",
+      "continent": "Oceania",
+      "providers": {
+        "gdelt-doc": {
+          "status": "error",
+          "error": "HTTP Error 429: Too Many Requests",
+          "results": 0
+        }
+      },
+      "results": 0
+    },
+    "VU": {
+      "country": "Vanuatu",
+      "continent": "Oceania",
+      "providers": {
+        "gdelt-doc": {
+          "status": "ok",
+          "results": 0
+        }
+      },
+      "results": 0
+    },
+    "AR": {
+      "country": "Argentina",
+      "continent": "South America",
+      "providers": {
+        "gdelt-doc": {
+          "status": "ok",
+          "results": 5
+        }
+      },
+      "results": 5
+    },
+    "BR": {
+      "country": "Brazil",
+      "continent": "South America",
+      "providers": {
+        "gdelt-doc": {
+          "status": "ok",
+          "results": 34
+        }
+      },
+      "results": 34
+    },
+    "BO": {
+      "country": "Bolivia",
+      "continent": "South America",
+      "providers": {
+        "gdelt-doc": {
+          "status": "error",
+          "error": "HTTP Error 429: Too Many Requests",
+          "results": 0
+        }
+      },
+      "results": 0
+    },
+    "CL": {
+      "country": "Chile",
+      "continent": "South America",
+      "providers": {
+        "gdelt-doc": {
+          "status": "error",
+          "error": "HTTP Error 429: Too Many Requests",
+          "results": 0
+        }
+      },
+      "results": 0
+    },
+    "EC": {
+      "country": "Ecuador",
+      "continent": "South America",
+      "providers": {
+        "gdelt-doc": {
+          "status": "ok",
+          "results": 2
+        }
+      },
+      "results": 2
+    },
+    "CO": {
+      "country": "Colombia",
+      "continent": "South America",
+      "providers": {
+        "gdelt-doc": {
+          "status": "error",
+          "error": "HTTP Error 429: Too Many Requests",
+          "results": 0
+        }
+      },
+      "results": 0
+    },
+    "FK": {
+      "country": "Falkland Islands",
+      "continent": "South America",
+      "providers": {
+        "gdelt-doc": {
+          "status": "error",
+          "error": "HTTP Error 429: Too Many Requests",
+          "results": 0
+        }
+      },
+      "results": 0
+    },
+    "GY": {
+      "country": "Guyana",
+      "continent": "South America",
+      "providers": {
+        "gdelt-doc": {
+          "status": "error",
+          "error": "HTTP Error 429: Too Many Requests",
+          "results": 0
+        }
+      },
+      "results": 0
+    },
+    "GF": {
+      "country": "French Guiana",
+      "continent": "South America",
+      "providers": {
+        "gdelt-doc": {
+          "status": "ok",
+          "results": 0
+        }
+      },
+      "results": 0
+    },
+    "PE": {
+      "country": "Peru",
+      "continent": "South America",
+      "providers": {
+        "gdelt-doc": {
+          "status": "error",
+          "error": "Expecting value: line 1 column 1 (char 0)",
+          "results": 0
+        }
+      },
+      "results": 0
+    },
+    "SR": {
+      "country": "Suriname",
+      "continent": "South America",
+      "providers": {
+        "gdelt-doc": {
+          "status": "error",
+          "error": "HTTP Error 429: Too Many Requests",
+          "results": 0
+        }
+      },
+      "results": 0
+    },
+    "PY": {
+      "country": "Paraguay",
+      "continent": "South America",
+      "providers": {
+        "gdelt-doc": {
+          "status": "error",
+          "error": "HTTP Error 429: Too Many Requests",
+          "results": 0
+        }
+      },
+      "results": 0
+    },
+    "VE": {
+      "country": "Venezuela",
+      "continent": "South America",
+      "providers": {
+        "gdelt-doc": {
+          "status": "ok",
+          "results": 28
+        }
+      },
+      "results": 28
+    },
+    "UY": {
+      "country": "Uruguay",
+      "continent": "South America",
+      "providers": {
+        "gdelt-doc": {
+          "status": "ok",
+          "results": 0
+        }
+      },
+      "results": 0
+    }
+  }
+}
